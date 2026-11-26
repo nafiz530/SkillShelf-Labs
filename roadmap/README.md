@@ -1,6 +1,6 @@
 # Roadmap: From First Skill to Your Own
 
-A step-by-step path for beginners. Each stage ends with one small project. Do them in order.
+A step-by-step path for anyone who wants to get more out of AI. Each stage ends with one small project. Already comfortable with prompts? Skim Stages 1 and 2 and jump to Stage 3.
 
 ## Stage 1: Use your first skills (Day 1)
 
@@ -27,14 +27,14 @@ A step-by-step path for beginners. Each stage ends with one small project. Do th
 **Goal:** Turn a task you repeat into a reusable skill.
 
 - Copy the [template](../templates/SKILL_TEMPLATE/README.md)
-- Pick a task you do often (emails, notes, studying)
+- Pick a task you do often (emails, notes, studying, code review)
 - Test it on 3 different inputs and fix what breaks
 
 **Project:** One working skill with a README and a tested example.
 
 ## Stage 4: Share it (Week 3)
 
-**Goal:** Make your first open-source contribution.
+**Goal:** Make your open-source contribution.
 
 - Follow [CONTRIBUTING.md](../CONTRIBUTING.md)
 - Open a pull request adding your skill
@@ -44,7 +44,8 @@ A step-by-step path for beginners. Each stage ends with one small project. Do th
 ## Stage 5: Go further
 
 - Combine skills into a workflow (summarize, then write an email)
-- Use skills with code: APIs, scripts, small apps
+- Use skills with code: APIs, scripts, small apps, automated pipelines
+- Write advanced skills: code review, test generation, research and analysis
 - Help review other people's skills
 - Translate a skill into your language
 
