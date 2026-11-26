@@ -1,0 +1,40 @@
+name: Problem with a skill
+description: A skill gives a wrong, confusing, or broken result, or a README link is broken.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill or page?
+      placeholder: e.g. skills/coding/explain-error
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of problem?
+      options:
+        - The result is wrong or low quality
+        - The instructions are unclear
+        - A link is broken
+        - Typo or formatting
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Paste your input and the result (remove any private data or keys).
+    validations:
+      required: true
+  - type: input
+    id: assistant
+    attributes:
+      label: Which AI assistant did you use?
+      placeholder: e.g. Claude, ChatGPT, Gemini
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
