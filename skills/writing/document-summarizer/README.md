@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
@@ -75,12 +75,12 @@ Northfield Library will move its catalog and member accounts to a new system cal
 >   - Catalog offline: Friday, February 28, 6 p.m. until Monday, March 3, 9 a.m.
 >   - Cost: $18,000 per year, about $4,000 less than the current contract (per director Maria Lopez)
 >   - Staff training: February 20 and 21
->   - Contact: help@northfieldlibrary.example
+>   - Contact: `help@northfieldlibrary.example`
 >
 > - **Next steps:**
 >   - Members: set a new password the first time they log in.
 >   - Staff: attend training on February 20 or 21.
->   - Anyone with questions: email help@northfieldlibrary.example.
+>   - Anyone with questions: email `help@northfieldlibrary.example`.
 
 ---
 
@@ -95,6 +95,14 @@ Northfield Library will move its catalog and member accounts to a new system cal
 
 - Very long documents may need to be summarized in parts.
 - It cannot verify whether the document itself is correct.
+
+---
+
+## 🔗 Related skills
+
+- ✉️ [Email Writer](../email-writer/README.md) — turn the summary into a message worth sending
+- 📊 [Research Brief](../../business/research-brief/README.md) — when the notes are research, not one document
+- ⛓️ [Summarize, then Email workflow](../../../workflows/summarize-then-email.md) — this skill as step one of a two-step flow
 
 ---
 
