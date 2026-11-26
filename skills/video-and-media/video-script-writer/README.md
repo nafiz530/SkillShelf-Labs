@@ -4,7 +4,7 @@
 
 **Category:** Video & Media
 **Level:** Beginner
-**Works with:** Claude, ChatGPT, Gemini
+**Designed for:** Claude, ChatGPT, Gemini and other AI assistants (tested on: add yours)
 
 ## What it does
 
@@ -23,7 +23,7 @@ Give it a topic and get a ready-to-record script: a strong opening hook, scene-b
 **Input**
 
 ```
-Topic: 3 beginner mistakes when using Git. Audience: students. 45 seconds.
+Topic: 3 common mistakes when using Git. Audience: students. 45 seconds.
 ```
 
 **Output (shape of a good answer)**
