@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
@@ -112,6 +112,14 @@ Needs Python 3.10+. No other dependencies.
 
 - It can only document what you tell it or show it.
 - Review the commands before publishing.
+
+---
+
+## 🔗 Related skills
+
+- 🔍 [Code Reviewer](../code-reviewer/README.md) — get the project reviewed before you document it
+- ✒️ [Proofreader](../../writing/proofreader/README.md) — the final polish pass before publishing
+- 🧾 [Commit Message Writer](../commit-message-writer/README.md) — commit the README properly
 
 ---
 
