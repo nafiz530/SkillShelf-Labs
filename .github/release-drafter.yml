@@ -1,0 +1,39 @@
+# Config for release-drafter (used by .github/workflows/release-drafter.yml).
+# Labels on merged PRs sort the notes into these sections.
+
+name-template: "v$RESOLVED_VERSION"
+tag-template: "v$RESOLVED_VERSION"
+
+categories:
+  - title: "🚀 New skills"
+    labels: ["coding", "writing", "learning", "productivity", "video and media", "business"]
+  - title: "⛓️ Workflows"
+    labels: ["workflow"]
+  - title: "🌐 Gallery & discovery"
+    labels: ["gallery"]
+  - title: "📚 Documentation & guides"
+    labels: ["documentation"]
+  - title: "🛠️ Maintenance"
+    labels: ["chore", "links"]
+
+change-template: "- $TITLE (#$NUMBER) by @$AUTHOR"
+change-title-escapes: '\<*_&'
+version-resolver:
+  major:
+    labels: ["breaking change"]
+  minor:
+    labels: ["enhancement", "skill idea", "coding", "writing", "learning", "productivity", "video and media", "business", "workflow", "gallery"]
+  patch:
+    labels: ["bug", "chore", "documentation", "links"]
+  default: patch
+
+template: |
+  ## What's new in v$RESOLVED_VERSION
+
+  $CHANGES
+
+  ## Contributors
+
+  $CONTRIBUTORS
+
+  **Full diff**: $COMPARE_URL
