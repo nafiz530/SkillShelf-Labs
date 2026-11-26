@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
@@ -84,12 +84,14 @@ Topic: 3 common mistakes when using Git. Audience: students. 45 seconds.
 
 - It writes the script, not the video. Pair it with the [AI Video Prompt Builder](../ai-video-prompt-builder/README.md) to generate visuals.
 
-
 ---
 
-## 🔗 Pairs well with
+## 🔗 Related skills
 
-**[AI Video Prompt Builder](../ai-video-prompt-builder/README.md)**: Turn each scene into a prompt for an AI video generator.
+- 🎥 [AI Video Prompt Builder](../ai-video-prompt-builder/README.md) — turn each scene into a video-generation prompt
+- 🖼️ [Image Prompt Builder](../image-prompt-builder/README.md) — stills for thumbnails and cards
+- 🏷️ [Video Title & Description Writer](../video-title-writer/README.md) — title, description, and tags once the video exists
+- ⛓️ [Script to Video Prompt workflow](../../../workflows/script-to-video-prompt.md) — script to prompts, step by step
 
 ---
 
