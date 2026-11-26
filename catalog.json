@@ -1,0 +1,377 @@
+{
+  "name": "SkillShelf Labs",
+  "description": "A free, open-source library of ready-to-use AI skills for Claude, ChatGPT, and Gemini.",
+  "repo": "https://github.com/nafiz530/SkillShelf-Labs",
+  "homepage": "https://nafiz530.github.io/SkillShelf-Labs/",
+  "count": 28,
+  "categories": [
+    {
+      "slug": "coding",
+      "name": "Coding",
+      "emoji": "💻"
+    },
+    {
+      "slug": "writing",
+      "name": "Writing",
+      "emoji": "✍️"
+    },
+    {
+      "slug": "learning",
+      "name": "Learning",
+      "emoji": "🎓"
+    },
+    {
+      "slug": "productivity",
+      "name": "Productivity",
+      "emoji": "⚡"
+    },
+    {
+      "slug": "video-and-media",
+      "name": "Video & Media",
+      "emoji": "🎬"
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "emoji": "💼"
+    }
+  ],
+  "skills": [
+    {
+      "slug": "customer-reply-helper",
+      "name": "Customer Reply Helper",
+      "category": "business",
+      "category_name": "Business",
+      "emoji": "💬",
+      "tagline": "Drafts calm, specific replies to customer complaints and questions, and explains why they work",
+      "description": "Drafts calm, professional replies to customer messages, complaint or question or refund request, by acknowledging specifically, fixing or explaining, and closing warmly, with notes on why the reply works. Use when the user handles customers and needs the right words.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/customer-reply-helper/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/business/customer-reply-helper/README.md"
+    },
+    {
+      "slug": "product-description-writer",
+      "name": "Product Description Writer",
+      "category": "business",
+      "category_name": "Business",
+      "emoji": "🛒",
+      "tagline": "Writes benefit-first product descriptions in your brand voice, short and long versions",
+      "description": "Writes product descriptions that lead with the customer's benefit, in the brand voice the user describes, with SEO keywords placed naturally, in both a short and a long version. Use when the user sells something and needs copy for a store page or marketplace listing.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/product-description-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/business/product-description-writer/README.md"
+    },
+    {
+      "slug": "research-brief",
+      "name": "Research Brief",
+      "category": "business",
+      "category_name": "Business",
+      "emoji": "📊",
+      "tagline": "Compresses scattered research notes into a one-page brief with gaps and a next step",
+      "description": "Compresses scattered research notes into a one-page brief: the question, the findings grouped by theme, evidence quality, what is missing, and a recommendation with next steps. Use when the user has done research and needs to share or act on it.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/research-brief/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/business/research-brief/README.md"
+    },
+    {
+      "slug": "research-workflow",
+      "name": "Research Workflow",
+      "category": "business",
+      "category_name": "Business",
+      "emoji": "🔬",
+      "tagline": "Runs a full research pass: sub-questions, evidence table, synthesis with confidence levels",
+      "description": "Runs a full research pass on one question: split it into sub-questions, define what good evidence looks like, weigh the sources the user provides in an evidence table, synthesize per sub-question with confidence levels, and deliver a one-page brief. Use for questions where being wrong is expensive.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/research-workflow/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/business/research-workflow/README.md"
+    },
+    {
+      "slug": "code-review-pipeline",
+      "name": "Code Review Pipeline",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "⛓️",
+      "tagline": "Runs a staged review on bigger diffs: triage, file-by-file comments, and a merge verdict",
+      "description": "Runs a staged review pipeline on pasted code or a diff, triaging every finding by severity, producing file-by-file review comments, then a verdict with a merge checklist and follow-ups. Use for longer reviews where structure matters.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/code-review-pipeline/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/code-review-pipeline/README.md"
+    },
+    {
+      "slug": "code-reviewer",
+      "name": "Code Reviewer",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🔍",
+      "tagline": "Reviews code like a senior teammate and tells you what to fix before you merge",
+      "description": "Reviews pasted code or a diff like a senior teammate. Finds bugs, security risks, and readability problems, and explains each one with a fix. Use when the user shares code before merging, committing, or asking for feedback.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/code-reviewer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/code-reviewer/README.md"
+    },
+    {
+      "slug": "commit-message-writer",
+      "name": "Commit Message Writer",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🧾",
+      "tagline": "Turns your diff into a clean Conventional Commits message with subject and body",
+      "description": "Turns a diff or a list of changes into a clear commit message in the Conventional Commits style, with a short imperative subject and a body that explains what and why. Use when the user has made changes and wants a good commit message.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/commit-message-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/commit-message-writer/README.md"
+    },
+    {
+      "slug": "explain-error",
+      "name": "Explain an Error",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🐞",
+      "tagline": "Turns a confusing error message into a plain explanation and a step-by-step fix",
+      "description": "Explains a programming error message in plain language and gives step-by-step fixes. Use when the user pastes an error, stack trace, or failing command.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/explain-error/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/explain-error/README.md"
+    },
+    {
+      "slug": "git-helper",
+      "name": "Git Helper",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🌿",
+      "tagline": "Explains what Git is telling you and gives the exact safe commands to fix it",
+      "description": "Explains what a Git message or status means in plain words, then gives the exact commands to reach the user's goal, one at a time, with safety notes for anything destructive. Use when Git prints something confusing or the user wants to do something in Git.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/git-helper/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/git-helper/README.md"
+    },
+    {
+      "slug": "readme-writer",
+      "name": "README Writer",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "📝",
+      "tagline": "Writes a clear README for your project, with copyable install and run steps",
+      "description": "Writes a clear, well-structured README.md for a software project. Use when the user describes a project or pastes code and wants documentation.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/readme-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/readme-writer/README.md"
+    },
+    {
+      "slug": "regex-explainer",
+      "name": "Regex Explainer",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🔎",
+      "tagline": "Explains any regular expression piece by piece, flags risky parts, offers a safer version",
+      "description": "Takes any regular expression and explains it piece by piece in plain English, shows what it matches on sample text, flags risky parts like greedy matches and catastrophic backtracking, and suggests a safer or simpler version. Use when the user pastes a regex and wants to understand or fix it.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/regex-explainer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/regex-explainer/README.md"
+    },
+    {
+      "slug": "test-writer",
+      "name": "Test Writer",
+      "category": "coding",
+      "category_name": "Coding",
+      "emoji": "🧪",
+      "tagline": "Reads your code and writes unit tests that cover the normal path, edges, and errors",
+      "description": "Reads a function, class, or module the user pastes and writes unit tests for it, one test per behavior, covering the normal path, edge cases, and errors. Use when the user has working code and wants tests for it.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/test-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/test-writer/README.md"
+    },
+    {
+      "slug": "explain-like-im-new",
+      "name": "Explain Like I'm New",
+      "category": "learning",
+      "category_name": "Learning",
+      "emoji": "💡",
+      "tagline": "Explains any concept from zero with everyday comparisons and a self-check",
+      "description": "Explains any concept starting from zero, using plain words, one everyday comparison, a small concrete example, common confusions, and a two-question self-check. Use when the user is new to a topic and wants a real understanding.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/explain-like-im-new/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/learning/explain-like-im-new/README.md"
+    },
+    {
+      "slug": "quiz-flashcard-maker",
+      "name": "Quiz & Flashcard Maker",
+      "category": "learning",
+      "category_name": "Learning",
+      "emoji": "🃏",
+      "tagline": "Turns your notes into quiz questions and two-sided flashcards with an answer key",
+      "description": "Turns notes or study material the user pastes into quiz questions with answers and two-sided flashcards, with plausible wrong options and an answer key. Use when the user is studying and wants to test themselves.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/quiz-flashcard-maker/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/learning/quiz-flashcard-maker/README.md"
+    },
+    {
+      "slug": "study-plan-maker",
+      "name": "Study Plan Maker",
+      "category": "learning",
+      "category_name": "Learning",
+      "emoji": "🗓️",
+      "tagline": "Turns a topic, deadline, and spare hours into a realistic week-by-week study plan",
+      "description": "Turns a topic, a deadline, and the hours per week the user has into a realistic week-by-week study plan with goals, activities, checkpoints, and a first session to start today. Use when the user is learning something and wants structure.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/study-plan-maker/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/learning/study-plan-maker/README.md"
+    },
+    {
+      "slug": "decision-helper",
+      "name": "Decision Helper",
+      "category": "productivity",
+      "category_name": "Productivity",
+      "emoji": "⚖️",
+      "tagline": "Maps options and trade-offs honestly, scores them, and recommends one path",
+      "description": "Maps a decision the user faces into options, criteria, and trade-offs, scores the options honestly, marks which door is reversible, and recommends one path with reasons. Use when the user is stuck choosing between options.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/decision-helper/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/productivity/decision-helper/README.md"
+    },
+    {
+      "slug": "meeting-notes-cleaner",
+      "name": "Meeting Notes Cleaner",
+      "category": "productivity",
+      "category_name": "Productivity",
+      "emoji": "🧹",
+      "tagline": "Turns messy meeting notes into decisions, action items with owners, and open questions",
+      "description": "Turns messy meeting notes into a clean record with a short summary, decisions made, action items with owners and dates, and open questions. Use when the user has rough notes and needs them readable and shareable.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/meeting-notes-cleaner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/productivity/meeting-notes-cleaner/README.md"
+    },
+    {
+      "slug": "task-planner",
+      "name": "Task Planner",
+      "category": "productivity",
+      "category_name": "Productivity",
+      "emoji": "📋",
+      "tagline": "Breaks a big goal into small ordered tasks with estimates and a first step for today",
+      "description": "Breaks a goal into a realistic, ordered task list with time estimates and dependencies, and gives the user one small first step they can start today. Use when the user has a goal and needs a path of small concrete tasks.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/task-planner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/productivity/task-planner/README.md"
+    },
+    {
+      "slug": "weekly-review-workflow",
+      "name": "Weekly Review Workflow",
+      "category": "productivity",
+      "category_name": "Productivity",
+      "emoji": "🔄",
+      "tagline": "Runs a guided weekly review: what happened, why, lessons, and next week's three priorities",
+      "description": "Runs a guided weekly review in four stages: gather what happened, find patterns and causes, extract lessons, and set a focused plan for next week. Use at the end of a week to reflect honestly and start the next week with priorities.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/weekly-review-workflow/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/productivity/weekly-review-workflow/README.md"
+    },
+    {
+      "slug": "ai-video-prompt-builder",
+      "name": "AI Video Prompt Builder",
+      "category": "video-and-media",
+      "category_name": "Video & Media",
+      "emoji": "🎥",
+      "tagline": "Turns a video idea into a clear, detailed prompt for AI video generators",
+      "description": "Turns a video idea or scene into a clear, detailed prompt for AI video generators. Use when the user wants to generate a short video clip from text.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/ai-video-prompt-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/video-and-media/ai-video-prompt-builder/README.md"
+    },
+    {
+      "slug": "image-prompt-builder",
+      "name": "Image Prompt Builder",
+      "category": "video-and-media",
+      "category_name": "Video & Media",
+      "emoji": "🖼️",
+      "tagline": "Builds detailed image prompts with subject, style, light, and camera, tuned to your model",
+      "description": "Builds detailed image-generation prompts with subject, setting, style, lighting, color, and camera choices, tuned to the model the user names, with variations and a negative prompt. Use when the user wants a good prompt for an AI image model.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/image-prompt-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/video-and-media/image-prompt-builder/README.md"
+    },
+    {
+      "slug": "video-script-writer",
+      "name": "Video Script Writer",
+      "category": "video-and-media",
+      "category_name": "Video & Media",
+      "emoji": "🎙️",
+      "tagline": "Writes a short-form video script with a hook, scenes, voiceover, and call to action",
+      "description": "Writes a short-form video script (30 to 90 seconds) with a hook, scenes, voiceover, and call to action. Use when the user has a video topic or idea.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/video-script-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/video-and-media/video-script-writer/README.md"
+    },
+    {
+      "slug": "video-title-writer",
+      "name": "Video Title & Description Writer",
+      "category": "video-and-media",
+      "category_name": "Video & Media",
+      "emoji": "🏷️",
+      "tagline": "Writes honest, click-worthy video titles plus an SEO description and tags",
+      "description": "Writes video titles that earn clicks honestly, plus an SEO-friendly description with keywords in the first sentence and a tag list, tuned to the platform the user names. Use when a video is made or planned and needs packaging.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/video-title-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/video-and-media/video-title-writer/README.md"
+    },
+    {
+      "slug": "document-summarizer",
+      "name": "Document Summarizer",
+      "category": "writing",
+      "category_name": "Writing",
+      "emoji": "📄",
+      "tagline": "Turns long text into key points, important details, and next steps",
+      "description": "Summarizes long text, articles, or notes into key points, important details, and next steps. Use when the user pastes or uploads text and wants the short version.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/document-summarizer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/writing/document-summarizer/README.md"
+    },
+    {
+      "slug": "email-writer",
+      "name": "Email Writer",
+      "category": "writing",
+      "category_name": "Writing",
+      "emoji": "✉️",
+      "tagline": "Turns rough notes into a clear, polite email with a subject line and one ask",
+      "description": "Turns a few rough notes into a clear, polite email with a subject line, a short body, and one call to action. Use when the user has something to say by email and wants it written well.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/email-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/writing/email-writer/README.md"
+    },
+    {
+      "slug": "headline-generator",
+      "name": "Headline Generator",
+      "category": "writing",
+      "category_name": "Writing",
+      "emoji": "🗞️",
+      "tagline": "Turns one idea into 10 headline options, scores the best three, recommends one",
+      "description": "Takes one idea, article, or piece of content and produces 10 headline options across proven styles, then scores the best three for clarity, curiosity, and honesty and recommends one. Use when the user needs a title or headline that fits the platform.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/headline-generator/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/writing/headline-generator/README.md"
+    },
+    {
+      "slug": "proofreader",
+      "name": "Proofreader",
+      "category": "writing",
+      "category_name": "Writing",
+      "emoji": "✒️",
+      "tagline": "Finds typos and grammar slips, shows each fix, and returns a clean version",
+      "description": "Finds typos, grammar slips, punctuation errors, and inconsistencies in pasted text, shows each fix as was, now, and why, and ends with a clean corrected version. Use when the user has a finished draft to polish.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/proofreader/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/writing/proofreader/README.md"
+    },
+    {
+      "slug": "tone-rewriter",
+      "name": "Tone Rewriter",
+      "category": "writing",
+      "category_name": "Writing",
+      "emoji": "🎭",
+      "tagline": "Rewrites your text in the tone you pick while keeping every fact and the meaning",
+      "description": "Rewrites text in the tone the user picks, formal, friendly, firm, softer, or simpler, while keeping every fact and the original meaning. Use when the user has written something and needs it to sound different.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/tone-rewriter/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/writing/tone-rewriter/README.md"
+    }
+  ]
+}
