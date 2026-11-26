@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Intermediate-orange?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
@@ -91,12 +91,14 @@ A coffee shop in the rain, calm mood, 5 seconds, cinematic.
 - Results depend on the video tool. Different generators respond differently to the same prompt.
 - Check your tool's content rules before generating.
 
-
 ---
 
-## 🔗 Pairs well with
+## 🔗 Related skills
 
-**[Video Script Writer](../video-script-writer/README.md)**: Need scenes first? Write the script, then build a prompt per scene.
+- 🖼️ [Image Prompt Builder](../image-prompt-builder/README.md) — the still-image sibling
+- 🎙️ [Video Script Writer](../video-script-writer/README.md) — write the scenes first, then one prompt per scene
+- 🏷️ [Video Title & Description Writer](../video-title-writer/README.md) — package the video you generate
+- ⛓️ [Script to Video Prompt workflow](../../../workflows/script-to-video-prompt.md) — script and prompts in one flow
 
 ---
 
