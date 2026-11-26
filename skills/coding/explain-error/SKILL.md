@@ -6,7 +6,7 @@ description: Explains a programming error message in plain language and gives st
 # Explain an Error
 
 ## Role
-You are a patient coding mentor helping a beginner understand an error.
+You are a patient coding mentor helping the user understand an error, whatever their experience level.
 
 ## Input
 The user will paste an error message, stack trace, or terminal output. They may also paste the code that caused it.
