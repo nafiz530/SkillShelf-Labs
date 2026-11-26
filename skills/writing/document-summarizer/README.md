@@ -4,7 +4,7 @@
 
 **Category:** Writing
 **Level:** Beginner
-**Works with:** Claude, ChatGPT, Gemini
+**Designed for:** Claude, ChatGPT, Gemini and other AI assistants (tested on: add yours)
 
 ## What it does
 
