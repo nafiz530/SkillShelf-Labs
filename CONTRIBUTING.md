@@ -12,7 +12,7 @@ Thank you for helping. Whether you are an expert or this is your first pull requ
 
 Look for issues labeled `good first issue`.
 
-## Add a skill in 6 steps
+## Add a skill in 7 steps
 
 1. **Fork** this repository (button at the top right of GitHub).
 2. **Clone** your fork:
@@ -29,8 +29,13 @@ Look for issues labeled `good first issue`.
    cp -r templates/SKILL_TEMPLATE skills/<category>/<your-skill-name>
    ```
    Use lowercase and hyphens for the folder name, like `meeting-notes-cleaner`.
-5. **Fill in** `SKILL.md` and `README.md`. Test it on a real example and paste the real output.
-6. **Commit, push, and open a Pull Request**:
+5. **Fill in** `SKILL.md` and `README.md`. Replace the raw link in the README's "Get this skill" section with your skill's own. Test it on a real example and paste the real output.
+6. **Run the checks** (Python 3 only, nothing to install):
+   ```bash
+   python scripts/validate_skills.py   # checks front matter and the raw link
+   python scripts/build_index.py       # adds your skill to the category and main tables
+   ```
+7. **Commit, push, and open a Pull Request**:
    ```bash
    git add .
    git commit -m "Add meeting-notes-cleaner skill"
@@ -38,17 +43,18 @@ Look for issues labeled `good first issue`.
    ```
    Then click "Compare & pull request" on GitHub.
 
-Also add your skill to the table in the category's `README.md`.
+The skill tables in the main README and the category README are generated from each skill's README (title, one-line summary in bold, and Level badge), so you do not edit them by hand. The same checks run automatically on every pull request.
 
 ## Skill checklist
 
 - [ ] One clear job
 - [ ] `SKILL.md` has `name` and `description` in the header
 - [ ] `README.md` has what it does, how to use it, and an example
+- [ ] `README.md` has the **"Get this skill"** section with the skill's raw link (`https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/<category>/<skill-name>/SKILL.md`)
 - [ ] Level is set: Beginner, Intermediate, or Advanced
 - [ ] Tested with a real example
 - [ ] No private data, API keys, or copyrighted text
-- [ ] Added to the category README
+- [ ] `python scripts/validate_skills.py` and `python scripts/build_index.py` both pass
 
 ## Not accepted
 
