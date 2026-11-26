@@ -1,0 +1,53 @@
+name: New skill idea
+description: Suggest a skill you would like to see (or want to build yourself).
+title: "Skill idea: "
+labels: ["skill idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! One skill should do **one** job clearly.
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      placeholder: e.g. Meeting Notes Cleaner
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Coding
+        - Writing
+        - Learning
+        - Productivity
+        - Video & Media
+        - Business
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: What job should it do?
+      description: Describe the input a person gives and the output they should get.
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Who will build it?
+      options:
+        - I want to build it myself
+        - I would like someone else to build it
