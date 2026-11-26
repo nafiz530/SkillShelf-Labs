@@ -1,0 +1,9 @@
+# Default owner: everything needs a reviewer; nafiz530 maintains the library.
+*                               @nafiz530
+
+# Community and automation surfaces get the same owner today;
+# add per-category reviewers here as the library grows.
+/community/                     @nafiz530
+/.github/                       @nafiz530
+/scripts/                       @nafiz530
+/templates/                     @nafiz530
