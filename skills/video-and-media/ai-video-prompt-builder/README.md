@@ -4,7 +4,7 @@
 
 **Category:** Video & Media
 **Level:** Intermediate
-**Works with:** Claude, ChatGPT, Gemini. The prompt it writes can be used in most text-to-video tools.
+**Designed for:** Claude, ChatGPT, Gemini and other AI assistants (tested on: add yours)
 
 ## What it does
 
