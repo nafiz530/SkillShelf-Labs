@@ -4,11 +4,11 @@
 
 **Category:** Coding
 **Level:** Beginner
-**Works with:** Claude, ChatGPT, Gemini
+**Designed for:** Claude, ChatGPT, Gemini and other AI assistants (tested on: add yours)
 
 ## What it does
 
-Paste an error and get four things: what happened, why, how to fix it, and how to confirm the fix. Written for people who are new to coding.
+Paste an error and get four things: what happened, why, how to fix it, and how to confirm the fix. Clear enough for newcomers, quick enough for experienced developers.
 
 ## How to use
 
