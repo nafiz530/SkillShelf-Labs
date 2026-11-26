@@ -8,12 +8,12 @@
 ![Level](https://img.shields.io/badge/Level-Beginner%20%7C%20Intermediate%20%7C%20Advanced-orange?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
 > [!NOTE]
-> **Template instructions:** copy this folder to `skills/<category>/<your-skill-name>/`, then replace everything in `[brackets]`. Update the badges above (category and level) and delete this note.
+> **Template instructions:** copy this folder to `skills/<category>/<your-skill-name>/`, or generate it with `python scripts/new_skill.py <category> <your-skill-name>` which fills in the links for you. Replace everything in `[brackets]`. Update the badges above (category and level) and delete this note.
 > Set the badge **Category** and **Level** values to match your skill, and mention which assistants you tested on.
 
 ---
@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skill
 </div>
 
 > 💡 **Tip:** To download, open the raw link, then right-click and choose *Save as…* (or press `Ctrl/Cmd + S`). In Claude you can also upload the whole folder as a skill.
-
+>
 > [!WARNING]
 > Replace `[category]` and `[your-skill-name]` in the links above with your real folder names (for example `coding` and `explain-error`).
 
@@ -88,6 +88,13 @@ Two or three sentences in plain language.
 ## 👤 Author
 
 [@your-github-username](https://github.com/your-github-username)
+
+---
+
+## 🔗 Related skills
+
+- [Emoji] [A related skill](../<another-skill>/README.md) — one line on when to use it instead
+- [Emoji] [Another related skill](../../<category>/<skill>/README.md) — one line on when they pair up
 
 ---
 
