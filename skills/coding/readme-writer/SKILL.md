@@ -1,6 +1,6 @@
 ---
 name: readme-writer
-description: Writes a clear, beginner-friendly README.md for a software project. Use when the user describes a project or pastes code and wants documentation.
+description: Writes a clear, well-structured README.md for a software project. Use when the user describes a project or pastes code and wants documentation.
 ---
 
 # README Writer
