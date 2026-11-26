@@ -4,7 +4,7 @@
 
 **Category:** Coding / Writing / Learning / Productivity / Video & Media / Business
 **Level:** Beginner / Intermediate / Advanced
-**Works with:** Claude, ChatGPT, Gemini (tested on: ___)
+**Designed for:** Claude, ChatGPT, Gemini and other AI assistants (tested on: add yours)
 
 ## What it does
 
