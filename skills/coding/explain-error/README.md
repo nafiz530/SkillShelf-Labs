@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=for-the-badge)
 ![Works with](https://img.shields.io/badge/Works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
-[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips)
+[⬇️ Get the Skill](#-get-this-skill) · [🚀 How to use](#-how-to-use) · [🧪 Example](#-example) · [💡 Tips](#-tips) · [🔗 Related skills](#-related-skills)
 
 </div>
 
@@ -95,6 +95,14 @@ NameError: name 'user_name' is not defined
 
 - It cannot see your files. Paste the relevant code.
 - Always read a fix before running it, especially commands.
+
+---
+
+## 🔗 Related skills
+
+- 🌿 [Git Helper](../git-helper/README.md) — when the error is a Git message, not a traceback
+- 🔎 [Regex Explainer](../regex-explainer/README.md) — when the error came from a pattern you pasted
+- 🧪 [Test Writer](../test-writer/README.md) — lock the fix in with a regression test
 
 ---
 
