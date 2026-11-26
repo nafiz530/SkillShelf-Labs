@@ -1,0 +1,51 @@
+# Path → label mappings for actions/labeler (used by .github/workflows/labeler.yml).
+# Adding a skill? The category label lands automatically based on these paths.
+
+coding:
+  - changed-files:
+      - any-glob-to-any-file: "skills/coding/**"
+
+writing:
+  - changed-files:
+      - any-glob-to-any-file: "skills/writing/**"
+
+learning:
+  - changed-files:
+      - any-glob-to-any-file: "skills/learning/**"
+
+productivity:
+  - changed-files:
+      - any-glob-to-any-file: "skills/productivity/**"
+
+"video and media":
+  - changed-files:
+      - any-glob-to-any-file: "skills/video-and-media/**"
+
+business:
+  - changed-files:
+      - any-glob-to-any-file: "skills/business/**"
+
+workflow:
+  - changed-files:
+      - any-glob-to-any-file: "workflows/**"
+
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+        - "guides/**"
+        - "wiki/**"
+        - "*.md"
+        - "README.md"
+
+gallery:
+  - changed-files:
+      - any-glob-to-any-file:
+        - "docs/**"
+        - "catalog.json"
+
+chore:
+  - changed-files:
+      - any-glob-to-any-file:
+        - ".github/**"
+        - "scripts/**"
+        - "templates/**"
