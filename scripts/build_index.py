@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""Rebuild the skill tables in the root README and every category README.
+"""Rebuild the skill tables, catalog.json, and the gallery site data.
 
-Reads each skills/<category>/<skill>/README.md (title, tagline, level) and
-writes the tables between the AUTO markers. Standard library only.
+Reads each skills/<category>/<skill>/README.md (title, tagline, level) and the
+SKILL.md front matter (description), then writes:
+  - the skill tables in the root README and every category README
+  - catalog.json: the machine-readable list of all skills
+  - docs/index.html: the gallery site's embedded catalog (between CATALOG
+    markers), so the site and the tables are generated from the same data
 
-    python scripts/build_index.py           rewrite the tables
-    python scripts/build_index.py --check   exit 1 if any table is out of date
+    python scripts/build_index.py           rewrite everything
+    python scripts/build_index.py --check   exit 1 if anything is out of date
+
+Standard library only.
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -14,6 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
 RAW = "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/"
+REPO = "https://github.com/nafiz530/SkillShelf-Labs"
+CATALOG_PATH = ROOT / "catalog.json"
+SITE_PATH = ROOT / "docs" / "index.html"
 
 CATEGORIES = {
     "coding": ("💻", "Coding", "blue"),
@@ -24,6 +34,18 @@ CATEGORIES = {
     "business": ("💼", "Business", "teal"),
 }
 LEVEL_COLORS = {"Beginner": "brightgreen", "Intermediate": "orange", "Advanced": "red"}
+
+
+def front_matter(text):
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        return None
+    data = {}
+    for line in m.group(1).splitlines():
+        if ":" in line:
+            k, v = line.split(":", 1)
+            data[k.strip()] = v.strip()
+    return data
 
 
 def load_skills():
@@ -38,6 +60,7 @@ def load_skills():
         lvl = re.search(r"Level-(Beginner|Intermediate|Advanced)-", text)
         if not (h1 and tag and lvl):
             sys.exit(f"{readme.relative_to(ROOT)}: cannot read title, tagline or level badge")
+        fm = front_matter((folder / "SKILL.md").read_text(encoding="utf-8")) or {}
         found.append({
             "category": folder.parent.name,
             "slug": folder.name,
@@ -45,6 +68,7 @@ def load_skills():
             "title": h1.group(2).strip(),
             "tagline": tag.group(1).rstrip("."),
             "level": lvl.group(1),
+            "description": fm.get("description", ""),
             "raw": RAW + f"skills/{folder.parent.name}/{folder.name}/SKILL.md",
         })
     return found
@@ -71,6 +95,35 @@ def root_table(items):
     return "\n".join(rows)
 
 
+def build_catalog(items):
+    return {
+        "name": "SkillShelf Labs",
+        "description": "A free, open-source library of ready-to-use AI skills for Claude, ChatGPT, and Gemini.",
+        "repo": REPO,
+        "homepage": "https://nafiz530.github.io/SkillShelf-Labs/",
+        "count": len(items),
+        "categories": [
+            {"slug": key, "name": name, "emoji": emoji}
+            for key, (emoji, name, _color) in CATEGORIES.items()
+        ],
+        "skills": [
+            {
+                "slug": s["slug"],
+                "name": s["title"],
+                "category": s["category"],
+                "category_name": CATEGORIES.get(s["category"], ("", s["category"], ""))[1],
+                "emoji": s["emoji"],
+                "tagline": s["tagline"],
+                "description": s["description"],
+                "level": s["level"],
+                "raw": s["raw"],
+                "page": f"{REPO}/blob/main/skills/{s['category']}/{s['slug']}/README.md",
+            }
+            for s in items
+        ],
+    }
+
+
 def replace_block(text, name, body, path):
     start, end = f"<!-- {name}:START -->", f"<!-- {name}:END -->"
     if start not in text or end not in text:
@@ -87,7 +140,7 @@ def main():
 
     root = ROOT / "README.md"
     text = replace_block(root.read_text(encoding="utf-8"), "SKILLS", root_table(items), root)
-    text = re.sub(r"Starter%20skills-\d+-", f"Starter%20skills-{len(items)}-", text)
+    text = re.sub(r"Skill%20library-\d+-", f"Skill%20library-{len(items)}-", text)
     outputs[root] = text
 
     for key, (_, _, color) in CATEGORIES.items():
@@ -103,14 +156,27 @@ def main():
         text = replace_block(text, "SKILLS", category_table(mine), page)
         outputs[page] = text
 
-    stale = [p for p, t in outputs.items() if p.read_text(encoding="utf-8") != t]
+    outputs[CATALOG_PATH] = json.dumps(build_catalog(items), ensure_ascii=False, indent=2) + "\n"
+
+    if SITE_PATH.exists():
+        site_text = SITE_PATH.read_text(encoding="utf-8")
+        site_block = (
+            '<script type="application/json" id="catalog-data">\n'
+            + json.dumps(build_catalog(items), ensure_ascii=False, indent=2)
+            + "\n</script>"
+        )
+        outputs[SITE_PATH] = replace_block(site_text, "CATALOG", site_block, SITE_PATH)
+    else:
+        print("note: docs/index.html not found; the gallery site was not updated.")
+
+    stale = [p for p, t in outputs.items() if not p.exists() or p.read_text(encoding="utf-8") != t]
     if check:
         if stale:
             print("Out of date (run: python scripts/build_index.py):")
             for p in stale:
                 print("  -", p.relative_to(ROOT))
             sys.exit(1)
-        print(f"Index is up to date ({len(items)} skills).")
+        print(f"Index is up to date ({len(items)} skills; tables, catalog.json and gallery site checked).")
         return
     for p in stale:
         p.write_text(outputs[p], encoding="utf-8")
