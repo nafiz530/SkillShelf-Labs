@@ -1,6 +1,6 @@
-# Gotchas: Common Beginner Mistakes and Fixes
+# Gotchas: Common Mistakes and Fixes
 
-Short, practical fixes. Have one to add? See [CONTRIBUTING.md](../CONTRIBUTING.md).
+Short, practical fixes that save time at every level. Have one to add? See [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Prompting and AI
 
