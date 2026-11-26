@@ -1,6 +1,6 @@
 # Code of Conduct
 
-SkillShelf is a welcoming space for beginners and experts alike.
+SkillShelf Labs is a welcoming space for everyone, from first-time contributors to seasoned experts.
 
 ## Our standards
 
