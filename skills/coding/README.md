@@ -1,6 +1,6 @@
 # Coding Skills
 
-Skills for people learning to code or working with code.
+Skills for anyone reading, writing, or debugging code, from first scripts to production projects.
 
 | Skill | What it does | Level |
 |-------|--------------|-------|
