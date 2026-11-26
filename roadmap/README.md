@@ -1,0 +1,53 @@
+# Roadmap: From First Skill to Your Own
+
+A step-by-step path for beginners. Each stage ends with one small project. Do them in order.
+
+## Stage 1: Use your first skills (Day 1)
+
+**Goal:** Get a good result from an AI without writing your own prompt.
+
+- Read the main [README](../README.md)
+- Try [Explain an Error](../skills/coding/explain-error/README.md) with a real error you've seen
+- Try [Document Summarizer](../skills/writing/document-summarizer/README.md) on an article
+
+**Project:** Use 3 different skills and note which result surprised you.
+
+## Stage 2: Understand why skills work (Week 1)
+
+**Goal:** Learn the parts of a good instruction.
+
+- Open any `SKILL.md` and find: role, input, steps, output format, rules
+- Compare the same task with and without the skill
+- Read the [Gotchas](../gotchas/README.md) on prompting
+
+**Project:** Rewrite one skill in your own words and see if the result improves.
+
+## Stage 3: Write your own skill (Week 2)
+
+**Goal:** Turn a task you repeat into a reusable skill.
+
+- Copy the [template](../templates/SKILL_TEMPLATE/README.md)
+- Pick a task you do often (emails, notes, studying)
+- Test it on 3 different inputs and fix what breaks
+
+**Project:** One working skill with a README and a tested example.
+
+## Stage 4: Share it (Week 3)
+
+**Goal:** Make your first open-source contribution.
+
+- Follow [CONTRIBUTING.md](../CONTRIBUTING.md)
+- Open a pull request adding your skill
+
+**Project:** A merged pull request.
+
+## Stage 5: Go further
+
+- Combine skills into a workflow (summarize, then write an email)
+- Use skills with code: APIs, scripts, small apps
+- Help review other people's skills
+- Translate a skill into your language
+
+## Keep learning
+
+Learning resources change quickly. Prefer official documentation from the AI provider you use, and check dates on tutorials.
