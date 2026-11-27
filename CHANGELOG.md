@@ -10,6 +10,28 @@ All notable changes to SkillShelf Labs are documented here. The format follows [
 - Growing the newest shelves — data, career, marketing, teaching — with community skills
 - More documented workflows
 
+## [0.3.1] — 2026-11-27
+
+### Fixed
+
+- The gallery's meta description said "28 skills"; it now says 77, and `build_index.py` keeps the skill and shelf counts on `docs/index.html` and `docs/about.html` in sync (and checks them in `--check` mode)
+- The "Meet the Maker" badge row in the README had two broken badges and a malformed location badge; all are repaired
+- Example outputs are now labeled "Illustrative example output" instead of "from a real run", so the claim matches what the examples are
+- Two examples that echoed the maker's own details now use neutral ones
+
+### Changed
+
+- The maker profile (README, `ABOUT.md`, `assets/maker-card.svg`, and the gallery site) no longer lists school, class or city; it keeps name, role and country
+- The root README's skill table is compact (no raw-link column; those links live on each skill page, in the gallery and in `catalog.json`), cutting the README from 36 KB to about 22 KB
+- `catalog.json` entries now carry `tags` for search
+- The beginner workout skill's description now says when to use it
+
+### Added
+
+- `scripts/skill_tests.py`: static quality tests for every skill (when-to-use description, rules, examples, no secrets or personal details), a generated `tests/eval-cases.json`, and an optional live `eval` command that runs each skill through the Anthropic API and checks the promised output headings
+- CI now runs the skill tests and the eval-cases freshness check
+- `tests/README.md` explains the tests
+
 ## [0.3.0] — 2026-11-27
 
 ### Added
