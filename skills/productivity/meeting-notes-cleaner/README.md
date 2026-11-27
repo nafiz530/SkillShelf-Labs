@@ -88,7 +88,7 @@ Unclear in the notes:
 - "logo approved??" reads as uncertain; treated as open.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
