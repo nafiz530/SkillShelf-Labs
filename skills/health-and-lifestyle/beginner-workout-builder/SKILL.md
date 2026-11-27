@@ -1,6 +1,6 @@
 ---
 name: beginner-workout-builder
-description: Writes a 3-day progressive bodyweight-or-equipment routine from the user's equipment, time, and goals, with progression rules and honest rest days. Informational only, never medical advice.
+description: Writes a 3-day progressive bodyweight-or-equipment routine from the user's equipment, time, and goals, with progression rules and honest rest days. Use when someone wants a starter exercise plan. Informational only, never medical advice.
 ---
 
 # Beginner Workout Builder
