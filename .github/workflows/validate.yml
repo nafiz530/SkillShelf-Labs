@@ -20,3 +20,7 @@ jobs:
         run: python scripts/validate_skills.py
       - name: Check skill tables are up to date
         run: python scripts/build_index.py --check
+      - name: Run skill quality tests
+        run: python scripts/skill_tests.py check
+      - name: Check eval cases are up to date
+        run: python scripts/skill_tests.py cases --check
