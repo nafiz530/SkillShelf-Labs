@@ -32,7 +32,7 @@ Respond with:
 - **Test scene** — 6 lines, no name tags needed
 
 ## Example
-**Input:** `Character: 62-year-old night-shift laundromat owner, Rajshahi; keeps a tally of everyth…`
+**Input:** `Character: 62-year-old night-shift laundromat owner, Khulna; keeps a tally of everyth…`
 **Output:** Voice DNA: vocabulary is work-worn and practical, with sudden tender precision about fa…
 
 ## Rules
