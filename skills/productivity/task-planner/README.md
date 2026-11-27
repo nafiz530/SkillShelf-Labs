@@ -85,7 +85,7 @@ Cut for now: a blog section — it does not serve the finish
 line; add it after the site is live.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
