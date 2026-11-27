@@ -104,7 +104,7 @@ Not included: no discount offered — none was authorized;
 ask first if you want to add one.
 ```
 
-*(Example output from a real run; the names are made up for this page.)*
+*(Illustrative example output; the names are made up for this page.)*
 
 ---
 
