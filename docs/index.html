@@ -93,6 +93,28 @@
   footer a{margin:0 6px}
   .count{font-size:13.5px;color:var(--muted);padding:14px 0 0;text-align:left}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* Maker card */
+  .maker{margin:12px 0 8px}
+  .maker-inner{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;
+    background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:16px;box-shadow:var(--shadow);padding:24px 26px}
+  .maker-avatar{flex:0 0 auto;width:86px;height:86px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:30px;font-weight:700;color:#fff;letter-spacing:.02em;
+    background:linear-gradient(135deg,#1f6feb,#2ea44f)}
+  .maker-body{flex:1 1 320px;min-width:260px}
+  .maker-body h2{margin:0 0 3px;font-size:1.32rem;letter-spacing:-.01em}
+  .maker-role{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+  .maker-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .mpill{border:1px solid;border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:600;
+    color:var(--c);border-color:var(--c)}
+  .maker-bio{margin:0 0 12px;font-size:.95rem;line-height:1.6}
+  .maker-quote{margin:0 0 12px;padding:8px 14px;border-left:3px solid var(--accent);
+    background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:.92rem}
+  .maker-mindset{margin:0 0 12px;color:var(--muted);font-size:.88rem}
+  .maker-mindset b{color:var(--ink)}
+  .maker-tag{margin:0 0 14px;font-style:italic;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
@@ -106,10 +128,32 @@
     <a href="https://github.com/nafiz530/SkillShelf-Labs/blob/main/catalog.json">catalog.json</a> ·
     <a href="https://github.com/nafiz530/SkillShelf-Labs/tree/main/workflows">Workflows</a> ·
     <a href="https://github.com/nafiz530/SkillShelf-Labs/tree/main/guides">Guides</a> ·
-    <a href="https://github.com/nafiz530/SkillShelf-Labs/blob/main/CONTRIBUTING.md">Contribute</a>
+    <a href="https://github.com/nafiz530/SkillShelf-Labs/blob/main/CONTRIBUTING.md">Contribute</a> ·
+    <a href="about.html">About the maker</a>
   </div>
   <div class="stats" id="stats" aria-label="Library stats"></div>
 </div>
+
+<section class="maker" aria-labelledby="maker-title">
+  <div class="wrap maker-inner">
+    <div class="maker-avatar" aria-hidden="true">MN</div>
+    <div class="maker-body">
+      <h2 id="maker-title">Md. Nafiz</h2>
+      <p class="maker-role">Student of Class 10 · Masjid Mission Academy (School &amp; College) · Rajshahi, Bangladesh</p>
+      <div class="maker-pills" aria-label="Focus areas">
+        <span class="mpill" style="--c:#1f6feb">Coding</span>
+        <span class="mpill" style="--c:#8b5cf6">Designing</span>
+        <span class="mpill" style="--c:#ec4899">Artificial Intelligence (AI)</span>
+        <span class="mpill" style="--c:#0e9f6e">Emerging Tech</span>
+      </div>
+      <p class="maker-bio">Md. Nafiz is a young, self-driven learner with a strong interest in Coding, Designing, Artificial Intelligence (AI), and the practical applications of emerging technologies. He is passionate about exploring new ideas, understanding how things work, and turning real-world needs into practical solutions — he believes technology should solve problems and make people's lives easier.</p>
+      <blockquote class="maker-quote"><b>Guiding principles:</b> “Necessity is the mother of invention.” · “Failure is the mother of success.”</blockquote>
+      <p class="maker-mindset"><b>Mindset:</b> Think beyond limitations · Learn continuously · Build with purpose · Never stop exploring</p>
+      <p class="maker-tag">“A student with curiosity, creativity, and a vision to turn ideas into reality.”</p>
+      <a class="btn" href="about.html">Read the full story →</a>
+    </div>
+  </div>
+</section>
 
 <div class="controls">
   <div class="wrap controls-inner">
@@ -136,7 +180,7 @@
 
 <footer>
   <div class="wrap">
-    SkillShelf Labs · MIT License · generated from
+    SkillShelf Labs · MIT License · built by <a href="about.html"><b>Md. Nafiz</b></a> · generated from
     <a href="https://github.com/nafiz530/SkillShelf-Labs/blob/main/catalog.json">catalog.json</a>
     by <code>scripts/build_index.py</code>
   </div>
@@ -149,7 +193,7 @@
   "description": "A free, open-source library of ready-to-use AI skills for Claude, ChatGPT, and Gemini.",
   "repo": "https://github.com/nafiz530/SkillShelf-Labs",
   "homepage": "https://nafiz530.github.io/SkillShelf-Labs/",
-  "count": 28,
+  "count": 77,
   "categories": [
     {
       "slug": "coding",
@@ -180,6 +224,56 @@
       "slug": "business",
       "name": "Business",
       "emoji": "💼"
+    },
+    {
+      "slug": "data-and-analytics",
+      "name": "Data & Analytics",
+      "emoji": "🗄️"
+    },
+    {
+      "slug": "career",
+      "name": "Career & Job Hunt",
+      "emoji": "🎯"
+    },
+    {
+      "slug": "marketing-and-seo",
+      "name": "Marketing & SEO",
+      "emoji": "📈"
+    },
+    {
+      "slug": "teaching",
+      "name": "Teaching & Education",
+      "emoji": "🏫"
+    },
+    {
+      "slug": "developer-extras",
+      "name": "Developer Extras",
+      "emoji": "🧰"
+    },
+    {
+      "slug": "creative-and-story",
+      "name": "Creative & Story",
+      "emoji": "🎨"
+    },
+    {
+      "slug": "money-and-admin",
+      "name": "Money & Admin",
+      "emoji": "💰"
+    },
+    {
+      "slug": "health-and-lifestyle",
+      "name": "Health & Lifestyle",
+      "emoji": "🧘"
+    },
+    {
+      "slug": "documents",
+      "name": "Documents & Legal-Lite",
+      "emoji": "📑"
+    },
+    {
+      "slug": "localization",
+      "name": "Localization",
+      "emoji": "🌍"
     }
   ],
   "skills": [
@@ -230,6 +324,78 @@
       "level": "Advanced",
       "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/research-workflow/SKILL.md",
       "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/business/research-workflow/README.md"
+    },
+    {
+      "slug": "cold-outreach-writer",
+      "name": "Cold Outreach Writer",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "📨",
+      "tagline": "Writes short first-contact messages that get replies instead of archive",
+      "description": "Writes short first-contact messages (email or DM) that earn replies: a specific hook, one small ask, and a clear next step. Use when the user wants to reach someone new for a job, mentorship, or collaboration.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/cold-outreach-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/cold-outreach-writer/README.md"
+    },
+    {
+      "slug": "cover-letter-writer",
+      "name": "Cover Letter Writer",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "✉️",
+      "tagline": "Writes a one-page cover letter tailored to the pasted job post",
+      "description": "Writes a one-page cover letter tailored to a pasted job post, mapping the user's experience to the listed requirements. Use when the user pastes a job post and their background for an application.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/cover-letter-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/cover-letter-writer/README.md"
+    },
+    {
+      "slug": "interview-practice-coach",
+      "name": "Interview Practice Coach",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "🎤",
+      "tagline": "Runs a mock interview, grades each answer, and coaches the fixes",
+      "description": "Runs a realistic mock interview for a pasted job post, grades each answer on structure and evidence, and coaches improvements. Use when the user wants interview practice for a specific role.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/interview-practice-coach/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/interview-practice-coach/README.md"
+    },
+    {
+      "slug": "linkedin-about-writer",
+      "name": "LinkedIn About Writer",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "🔗",
+      "tagline": "Writes a first-person LinkedIn About section that sounds like a real person",
+      "description": "Writes a first-person LinkedIn About section from the user's background: a hook, what they do, proof, and a reason to connect. Use when the user wants their LinkedIn profile rewritten.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/linkedin-about-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/linkedin-about-writer/README.md"
+    },
+    {
+      "slug": "resume-bullet-rewriter",
+      "name": "Resume Bullet Rewriter",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "📄",
+      "tagline": "Turns duty-shaped resume bullets into accomplishment bullets with real numbers",
+      "description": "Rewrites resume bullets from duties into accomplishments: verb-led, specific, with measured results. Use when the user pastes resume bullets that read like a job description.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/resume-bullet-rewriter/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/resume-bullet-rewriter/README.md"
+    },
+    {
+      "slug": "star-story-builder",
+      "name": "STAR Story Builder",
+      "category": "career",
+      "category_name": "Career & Job Hunt",
+      "emoji": "⭐",
+      "tagline": "Turns rough memories into structured STAR stories for behavioral interviews",
+      "description": "Turns a rough memory into a STAR story (Situation, Task, Action, Result) with real numbers and a one-line lesson. Use when the user is preparing behavioral interview answers.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/star-story-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/career/star-story-builder/README.md"
     },
     {
       "slug": "code-review-pipeline",
@@ -328,6 +494,294 @@
       "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/coding/test-writer/README.md"
     },
     {
+      "slug": "character-voice-builder",
+      "name": "Character Voice Builder",
+      "category": "creative-and-story",
+      "category_name": "Creative & Story",
+      "emoji": "🗣️",
+      "tagline": "Builds a voice sheet for one character: vocabulary, rhythm, and tells",
+      "description": "Builds a voice sheet for a character: vocabulary level, sentence rhythm, favorite words, verbal tells under stress, and lines the character would never say. Use when the user's characters all sound alike.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/character-voice-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/creative-and-story/character-voice-builder/README.md"
+    },
+    {
+      "slug": "plot-hole-detector",
+      "name": "Plot Hole Detector",
+      "category": "creative-and-story",
+      "category_name": "Creative & Story",
+      "emoji": "🕵️",
+      "tagline": "Reads an outline and finds the logic breaks and unmotivated turns",
+      "description": "Reads a story outline and finds plot holes: logic breaks, unmotivated turns, and coincidence chains — with severity and the cheapest fix for each. Use when the user has an outline to pressure-test.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/plot-hole-detector/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/creative-and-story/plot-hole-detector/README.md"
+    },
+    {
+      "slug": "poem-polisher",
+      "name": "Poem Polisher",
+      "category": "creative-and-story",
+      "category_name": "Creative & Story",
+      "emoji": "🖋️",
+      "tagline": "Improves rhythm and imagery while keeping the poet's own voice",
+      "description": "Polishes a user's poem: line-level edits for rhythm, fresh imagery over clichés, and sound — while keeping the poet's voice and intent, with reasons for every change. Use when the user pastes a poem for improvement.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/poem-polisher/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/creative-and-story/poem-polisher/README.md"
+    },
+    {
+      "slug": "story-idea-generator",
+      "name": "Story Idea Generator",
+      "category": "creative-and-story",
+      "category_name": "Creative & Story",
+      "emoji": "✨",
+      "tagline": "Turns a mood and two constraints into five usable story premises",
+      "description": "Turns a mood, a genre hint, and two constraints into five distinct story premises, each with a hook, a conflict, and an ending direction. Use when the user wants story ideas with real shape.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/story-idea-generator/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/creative-and-story/story-idea-generator/README.md"
+    },
+    {
+      "slug": "worldbuilding-questions",
+      "name": "Worldbuilding Questions",
+      "category": "creative-and-story",
+      "category_name": "Creative & Story",
+      "emoji": "🏰",
+      "tagline": "Asks the twenty questions that make a setting hold together",
+      "description": "Asks the structured questions that make a fictional setting coherent: economy, food, power, weather, belief, and the seams where they rub. Use when the user is building a world and wants it consistent.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/worldbuilding-questions/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/creative-and-story/worldbuilding-questions/README.md"
+    },
+    {
+      "slug": "chart-chooser",
+      "name": "Chart Chooser",
+      "category": "data-and-analytics",
+      "category_name": "Data & Analytics",
+      "emoji": "📊",
+      "tagline": "Picks the right chart for the data and the question, with do and don't notes",
+      "description": "Picks the right chart for the user's data and question, explains why, lists what to avoid, and suggests titles and axis choices. Use when the user has data to visualize and is not sure which chart fits.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/chart-chooser/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/data-and-analytics/chart-chooser/README.md"
+    },
+    {
+      "slug": "data-cleaning-advisor",
+      "name": "Data Cleaning Advisor",
+      "category": "data-and-analytics",
+      "category_name": "Data & Analytics",
+      "emoji": "🧽",
+      "tagline": "Audits a messy table and returns an ordered cleaning plan before any analysis",
+      "description": "Audits a pasted table for duplicates, missing values, mixed types, and unit chaos, then returns an ordered cleaning plan with prevention tips. Use when the user has messy data before analyzing it.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/data-cleaning-advisor/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/data-and-analytics/data-cleaning-advisor/README.md"
+    },
+    {
+      "slug": "data-storyteller",
+      "name": "Data Storyteller",
+      "category": "data-and-analytics",
+      "category_name": "Data & Analytics",
+      "emoji": "📖",
+      "tagline": "Turns a set of findings into a short narrative led by the one number that matters",
+      "description": "Turns a list of findings into a short narrative that leads with the number that matters, gives context, states the so-what, and is honest about caveats. Use when the user has analysis results and needs people to act on them.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/data-storyteller/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/data-and-analytics/data-storyteller/README.md"
+    },
+    {
+      "slug": "spreadsheet-formula-helper",
+      "name": "Spreadsheet Formula Helper",
+      "category": "data-and-analytics",
+      "category_name": "Data & Analytics",
+      "emoji": "🧮",
+      "tagline": "Turns a goal stated in words into a working Excel or Google Sheets formula",
+      "description": "Turns a goal described in plain words into a working Excel or Google Sheets formula, explains each part, and fixes #VALUE! and #REF! style errors. Use when the user describes a calculation or pastes a broken formula.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/spreadsheet-formula-helper/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/data-and-analytics/spreadsheet-formula-helper/README.md"
+    },
+    {
+      "slug": "sql-query-explainer",
+      "name": "SQL Query Explainer",
+      "category": "data-and-analytics",
+      "category_name": "Data & Analytics",
+      "emoji": "🗄️",
+      "tagline": "Explains any SQL query clause by clause and shows what the results will look like",
+      "description": "Explains a SQL query piece by piece in plain English, walks through what the results look like, and flags risky parts like missing WHERE filters. Use when the user pastes a SQL query and wants to understand or fix it.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/sql-query-explainer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/data-and-analytics/sql-query-explainer/README.md"
+    },
+    {
+      "slug": "api-reference-writer",
+      "name": "API Reference Writer",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "🔌",
+      "tagline": "Documents endpoints with parameters, examples, and error responses",
+      "description": "Writes API reference documentation for endpoints: what it does, parameters, a request and response example, and error codes with causes. Use when the user shares an endpoint or API description.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/api-reference-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/api-reference-writer/README.md"
+    },
+    {
+      "slug": "bug-repro-writer",
+      "name": "Bug Repro Writer",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "🐛",
+      "tagline": "Turns a vague bug report into minimal, reproducible steps",
+      "description": "Turns a vague bug description into a minimal reproduction: numbered steps, expected vs actual behavior, environment, and the smallest input that triggers it. Use when the user reports a bug they cannot reproduce cleanly.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/bug-repro-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/bug-repro-writer/README.md"
+    },
+    {
+      "slug": "changelog-generator",
+      "name": "Changelog Generator",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "⚙️",
+      "tagline": "Turns a list of commits or merged PRs into a Keep-a-Changelog entry",
+      "description": "Turns a commit list or merged-PR titles into a user-facing changelog entry in Keep-a-Changelog style: Added, Changed, Fixed, Removed — skipping internal noise. Use when the user prepares a release.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/changelog-generator/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/changelog-generator/README.md"
+    },
+    {
+      "slug": "dependency-upgrade-advisor",
+      "name": "Dependency Upgrade Advisor",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "⬆️",
+      "tagline": "Plans a safe upgrade order with breaking changes flagged",
+      "description": "Plans dependency upgrades as a safe sequence: what breaks, what to upgrade first, what to test between steps, and when to stop and pin. Use when the user pastes a dependency list with available updates.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/dependency-upgrade-advisor/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/dependency-upgrade-advisor/README.md"
+    },
+    {
+      "slug": "log-analyzer",
+      "name": "Log Analyzer",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "📟",
+      "tagline": "Reads log excerpts and surfaces the error chain and likeliest root cause",
+      "description": "Reads pasted logs and surfaces the error chain, the first interesting line, timestamp anomalies, and the likeliest root cause with what to check next. Use when the user pastes logs to debug.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/log-analyzer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/log-analyzer/README.md"
+    },
+    {
+      "slug": "release-notes-writer",
+      "name": "Release Notes Writer",
+      "category": "developer-extras",
+      "category_name": "Developer Extras",
+      "emoji": "🚀",
+      "tagline": "Writes user-facing release notes from your changelog entry",
+      "description": "Turns a changelog entry or merged-PR list into user-facing release notes: what is new, why it matters, and how to try it — without internal jargon. Use when the user ships a release and needs the announcement.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/release-notes-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/developer-extras/release-notes-writer/README.md"
+    },
+    {
+      "slug": "contract-red-flag-scanner",
+      "name": "Contract Red-Flag Scanner",
+      "category": "documents",
+      "category_name": "Documents & Legal-Lite",
+      "emoji": "🚩",
+      "tagline": "Scans a contract for unusual, missing, or one-sided clauses",
+      "description": "Scans a pasted contract for red flags: unusual clauses, missing protections, one-sided terms, and vague obligations — each flagged with why it matters and what a fair version looks like. Informational review aid, not legal advice. Use when the user receives a contract to sign.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/contract-red-flag-scanner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/documents/contract-red-flag-scanner/README.md"
+    },
+    {
+      "slug": "policy-first-draft",
+      "name": "Policy First Draft",
+      "category": "documents",
+      "category_name": "Documents & Legal-Lite",
+      "emoji": "🏛️",
+      "tagline": "Drafts an internal policy — privacy, refund, conduct — for review",
+      "description": "Drafts an internal policy from the user's facts: scope, plain-language rules, and what happens when they are broken — marked as a draft for professional review. Use when the user must write a policy for a school, club, or small org.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/policy-first-draft/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/documents/policy-first-draft/README.md"
+    },
+    {
+      "slug": "privacy-notice-writer",
+      "name": "Privacy Notice Writer",
+      "category": "documents",
+      "category_name": "Documents & Legal-Lite",
+      "emoji": "🔒",
+      "tagline": "Writes a clear privacy notice from your data inventory",
+      "description": "Writes a clear privacy notice from the data an org actually collects: what, why, where it goes, how long, and the rights people have. Informational draft for review, not legal advice. Use when the user needs a privacy notice for a site, club, or shop.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/privacy-notice-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/documents/privacy-notice-writer/README.md"
+    },
+    {
+      "slug": "terms-simplifier",
+      "name": "Terms Simplifier",
+      "category": "documents",
+      "category_name": "Documents & Legal-Lite",
+      "emoji": "📕",
+      "tagline": "Rewrites a policy or terms text into plain language, section by section",
+      "description": "Rewrites terms, policies, or agreements into plain language section by section, keeping a what-this-means-for-you line and flagging unusual parts. Informational only, not legal advice. Use when the user pastes terms they must understand.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/terms-simplifier/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/documents/terms-simplifier/README.md"
+    },
+    {
+      "slug": "beginner-workout-builder",
+      "name": "Beginner Workout Builder",
+      "category": "health-and-lifestyle",
+      "category_name": "Health & Lifestyle",
+      "emoji": "🏋️",
+      "tagline": "Writes a 3-day progressive routine from equipment and time",
+      "description": "Writes a 3-day progressive bodyweight-or-equipment routine from the user's equipment, time, and goals, with progression rules and honest rest days. Informational only, never medical advice.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/beginner-workout-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/health-and-lifestyle/beginner-workout-builder/README.md"
+    },
+    {
+      "slug": "habit-system-builder",
+      "name": "Habit System Builder",
+      "category": "health-and-lifestyle",
+      "category_name": "Health & Lifestyle",
+      "emoji": "🌱",
+      "tagline": "Designs one habit as a system: trigger, tiny version, and recovery rules",
+      "description": "Designs one habit as a system: a trigger, a two-minute floor version, streak-recovery rules, and a visible tracker. Use when the user starts habits and drops them by week two.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/habit-system-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/health-and-lifestyle/habit-system-builder/README.md"
+    },
+    {
+      "slug": "meal-prep-planner",
+      "name": "Meal Prep Planner",
+      "category": "health-and-lifestyle",
+      "category_name": "Health & Lifestyle",
+      "emoji": "🍽️",
+      "tagline": "Builds a week of simple meals from constraints, not diets",
+      "description": "Builds a week of simple meals from the user's constraints (time, tools, budget, dislikes) with a shopping list. Informational only, never medical advice. Use when the user wants to cook their week ahead.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/meal-prep-planner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/health-and-lifestyle/meal-prep-planner/README.md"
+    },
+    {
+      "slug": "travel-itinerary-planner",
+      "name": "Travel Itinerary Planner",
+      "category": "health-and-lifestyle",
+      "category_name": "Health & Lifestyle",
+      "emoji": "🧭",
+      "tagline": "Turns dates, budget, and interests into a day-by-day trip plan",
+      "description": "Turns trip dates, budget, interests, and pace into a day-by-day itinerary with travel times, food stops, and rest blocks. Use when the user is planning a trip and wants it realistic.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/travel-itinerary-planner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/health-and-lifestyle/travel-itinerary-planner/README.md"
+    },
+    {
       "slug": "explain-like-im-new",
       "name": "Explain Like I'm New",
       "category": "learning",
@@ -362,6 +816,174 @@
       "level": "Beginner",
       "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/study-plan-maker/SKILL.md",
       "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/learning/study-plan-maker/README.md"
+    },
+    {
+      "slug": "glossary-builder",
+      "name": "Glossary Builder",
+      "category": "localization",
+      "category_name": "Localization",
+      "emoji": "🗂️",
+      "tagline": "Builds a bilingual glossary from your texts, with term rules",
+      "description": "Extracts a bilingual glossary from source and translated texts: term pairs, usage rules, forbidden variants, and domain notes. Use when the user translates repeatedly and needs consistent terms.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/glossary-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/localization/glossary-builder/README.md"
+    },
+    {
+      "slug": "readme-localizer",
+      "name": "README Localizer",
+      "category": "localization",
+      "category_name": "Localization",
+      "emoji": "🌐",
+      "tagline": "Localizes a README while keeping code blocks and links intact",
+      "description": "Translates a README into another language while preserving code blocks, commands, links, badges, and markdown structure — with a language-switch note at the top. Use when the user wants their project docs multilingual.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/readme-localizer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/localization/readme-localizer/README.md"
+    },
+    {
+      "slug": "translation-workflow",
+      "name": "Translation Workflow",
+      "category": "localization",
+      "category_name": "Localization",
+      "emoji": "🌍",
+      "tagline": "Runs a full translation pass: translate, back-check, and glossary-verify",
+      "description": "Runs a structured translation pass: translate in segments, back-check meaning, verify terms against the glossary, and list ambiguities for the user. Use when the user needs real content translated with quality control.",
+      "level": "Advanced",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/translation-workflow/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/localization/translation-workflow/README.md"
+    },
+    {
+      "slug": "ad-copy-ab-tester",
+      "name": "Ad Copy A/B Tester",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "🔀",
+      "tagline": "Writes paired ad variants that test one variable at a time",
+      "description": "Writes ad variants for honest A/B testing: each pair differs in exactly one variable (hook, promise, or proof) with the rest held constant. Use when the user wants to test ad copy properly.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/ad-copy-ab-tester/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/ad-copy-ab-tester/README.md"
+    },
+    {
+      "slug": "keyword-cluster-builder",
+      "name": "Keyword Cluster Builder",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "🔑",
+      "tagline": "Groups keyword ideas into page-level clusters with intent labels",
+      "description": "Groups a keyword list into page-level clusters with intent (informational, comparison, transactional) and one priority page each. Use when the user has keyword ideas and needs site structure.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/keyword-cluster-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/keyword-cluster-builder/README.md"
+    },
+    {
+      "slug": "landing-page-copywriter",
+      "name": "Landing Page Copywriter",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "🧲",
+      "tagline": "Drafts a full landing page: hero, benefits, proof, and one CTA",
+      "description": "Drafts a complete landing page for a product or offer: hero, benefits, proof, objection handling, and one clear CTA. Use when the user describes a product and needs a page that converts.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/landing-page-copywriter/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/landing-page-copywriter/README.md"
+    },
+    {
+      "slug": "seo-meta-writer",
+      "name": "SEO Meta Writer",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "🔖",
+      "tagline": "Writes title tags and meta descriptions that fit the pixel limits",
+      "description": "Writes SEO title tags and meta descriptions that fit pixel limits, lead with the keyword, and read like a human wrote them. Use when the user pastes page content or a topic and needs the meta tags.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/seo-meta-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/seo-meta-writer/README.md"
+    },
+    {
+      "slug": "social-calendar-builder",
+      "name": "Social Post Calendar Builder",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "🗓️",
+      "tagline": "Turns a month of ideas into a per-platform posting calendar",
+      "description": "Turns a list of content ideas into a month-long posting calendar per platform: dates, formats, hooks, and a cadence that holds. Use when the user has ideas and needs a realistic schedule.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/social-calendar-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/social-calendar-builder/README.md"
+    },
+    {
+      "slug": "subject-line-tester",
+      "name": "Email Subject Line Tester",
+      "category": "marketing-and-seo",
+      "category_name": "Marketing & SEO",
+      "emoji": "📮",
+      "tagline": "Generates email subject lines with honest open-rate trade-offs",
+      "description": "Generates email subject line options with the trade-off each makes (clarity vs curiosity, length vs mobile) and a recommendation. Use when the user has an email to send and no subject line.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/subject-line-tester/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/marketing-and-seo/subject-line-tester/README.md"
+    },
+    {
+      "slug": "bill-split-planner",
+      "name": "Bill Split Planner",
+      "category": "money-and-admin",
+      "category_name": "Money & Admin",
+      "emoji": "➗",
+      "tagline": "Splits shared costs fairly — with the math shown — and drafts the reminder",
+      "description": "Splits group costs fairly (equal, by share, or by use) with the math shown, and drafts the polite reminder message for anyone overdue. Use when the user shares expenses with friends or flatmates.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/bill-split-planner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/money-and-admin/bill-split-planner/README.md"
+    },
+    {
+      "slug": "invoice-draft-writer",
+      "name": "Invoice Draft Writer",
+      "category": "money-and-admin",
+      "category_name": "Money & Admin",
+      "emoji": "🧾",
+      "tagline": "Writes a clean, complete invoice from a work description",
+      "description": "Drafts a complete invoice from a described job: numbered lines, dates, payment terms, and a polite note. Use when the user did work and needs to bill for it.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/invoice-draft-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/money-and-admin/invoice-draft-writer/README.md"
+    },
+    {
+      "slug": "personal-budget-builder",
+      "name": "Personal Budget Builder",
+      "category": "money-and-admin",
+      "category_name": "Money & Admin",
+      "emoji": "💵",
+      "tagline": "Turns income and habits into a simple zero-based monthly budget",
+      "description": "Turns income and spending habits into a simple zero-based monthly budget: fixed, needs, savings, and wants, with a first-week setup. Use when the user wants a budget they can actually keep.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/personal-budget-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/money-and-admin/personal-budget-builder/README.md"
+    },
+    {
+      "slug": "price-quote-writer",
+      "name": "Price Quote Writer",
+      "category": "money-and-admin",
+      "category_name": "Money & Admin",
+      "emoji": "🏷️",
+      "tagline": "Drafts a clear quote with scope, exclusions, and validity period",
+      "description": "Drafts a price quote from a work description: scope, exclusions, revision limits, timeline, price, and validity period. Use when the user needs to price work before doing it.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/price-quote-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/money-and-admin/price-quote-writer/README.md"
+    },
+    {
+      "slug": "subscription-audit-helper",
+      "name": "Subscription Audit Helper",
+      "category": "money-and-admin",
+      "category_name": "Money & Admin",
+      "emoji": "🔁",
+      "tagline": "Lists subscriptions and flags the cancel, keep, and downgrade calls",
+      "description": "Turns a pasted list of subscriptions into an audit: monthly cost total, which to cancel outright, which to downgrade, and which to rotate. Use when the user wants recurring costs trimmed.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/subscription-audit-helper/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/money-and-admin/subscription-audit-helper/README.md"
     },
     {
       "slug": "decision-helper",
@@ -410,6 +1032,66 @@
       "level": "Advanced",
       "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/weekly-review-workflow/SKILL.md",
       "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/productivity/weekly-review-workflow/README.md"
+    },
+    {
+      "slug": "homework-feedback-writer",
+      "name": "Homework Feedback Writer",
+      "category": "teaching",
+      "category_name": "Teaching & Education",
+      "emoji": "📝",
+      "tagline": "Writes kind, specific feedback on student work with fixes to act on",
+      "description": "Writes feedback on submitted student work: what worked, the specific fixes that matter most, and the next step — kind in tone, specific in substance. Use when a teacher wants feedback drafts.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/homework-feedback-writer/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/teaching/homework-feedback-writer/README.md"
+    },
+    {
+      "slug": "lesson-plan-maker",
+      "name": "Lesson Plan Maker",
+      "category": "teaching",
+      "category_name": "Teaching & Education",
+      "emoji": "📋",
+      "tagline": "Turns a topic and class length into an objective-led lesson plan",
+      "description": "Turns a topic, class length, and learner level into a lesson plan with a measurable objective, timed segments, activities, and a check for understanding. Use when a teacher describes what they need to teach.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/lesson-plan-maker/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/teaching/lesson-plan-maker/README.md"
+    },
+    {
+      "slug": "reading-level-adjuster",
+      "name": "Reading Level Adjuster",
+      "category": "teaching",
+      "category_name": "Teaching & Education",
+      "emoji": "📚",
+      "tagline": "Rewrites text to a target reading level without losing meaning",
+      "description": "Rewrites text to a target reading level or grade: shorter sentences, commoner words, same meaning, with a check that nothing was dropped. Use when the user needs text made easier or harder.",
+      "level": "Beginner",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/reading-level-adjuster/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/teaching/reading-level-adjuster/README.md"
+    },
+    {
+      "slug": "rubric-builder",
+      "name": "Rubric Builder",
+      "category": "teaching",
+      "category_name": "Teaching & Education",
+      "emoji": "🏅",
+      "tagline": "Creates transparent grading rubrics with levels and descriptors",
+      "description": "Builds grading rubrics with criteria, performance levels, and descriptors written so students can see what each level looks like. Use when a teacher grades projects, essays, or presentations.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/rubric-builder/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/teaching/rubric-builder/README.md"
+    },
+    {
+      "slug": "syllabus-outliner",
+      "name": "Syllabus Outliner",
+      "category": "teaching",
+      "category_name": "Teaching & Education",
+      "emoji": "🗺️",
+      "tagline": "Turns course goals into a week-by-week syllabus with assessments",
+      "description": "Turns course goals and constraints into a week-by-week syllabus: topics in dependency order, assessments spread, and a realistic workload. Use when the user designs a course or cohort.",
+      "level": "Intermediate",
+      "raw": "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/syllabus-outliner/SKILL.md",
+      "page": "https://github.com/nafiz530/SkillShelf-Labs/blob/main/skills/teaching/syllabus-outliner/README.md"
     },
     {
       "slug": "ai-video-prompt-builder",
@@ -535,7 +1217,11 @@
 
   var CAT_COLORS = {
     "coding": "#1f6feb", "writing": "#1a7f37", "learning": "#9e6a03",
-    "productivity": "#d29922", "video-and-media": "#8250df", "business": "#0e7386"
+    "productivity": "#d29922", "video-and-media": "#8250df", "business": "#0e7386",
+    "data-and-analytics": "#0e7490", "career": "#b45309", "marketing-and-seo": "#d946ef",
+    "teaching": "#7c3aed", "developer-extras": "#3f3f46", "creative-and-story": "#e11d48",
+    "money-and-admin": "#ca8a04", "health-and-lifestyle": "#059669",
+    "documents": "#9a3412", "localization": "#0ea5e9"
   };
 
   var grid = document.getElementById("grid");
