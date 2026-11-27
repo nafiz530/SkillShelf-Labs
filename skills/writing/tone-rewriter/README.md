@@ -76,7 +76,7 @@ What changed:
 Still true: no facts added; the timeline claim is now attributed.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
