@@ -103,7 +103,7 @@ What would change my mind: an audit of the auto-rollback
 tool showing it has never fired on a Friday traffic pattern.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
