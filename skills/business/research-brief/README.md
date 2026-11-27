@@ -99,7 +99,7 @@ of 5 see a higher effective price, the cluster tightens),
 or a tier-1→tier-2 upgrade conversion number we do not have.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
