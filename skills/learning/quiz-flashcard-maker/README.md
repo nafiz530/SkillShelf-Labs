@@ -94,7 +94,7 @@ reactions and the Calvin cycle was not fully in your notes
 — one line about each would make question 3 rock solid.
 ```
 
-*(Example output from a real run, shortened to fit this page.)*
+*(Illustrative example output, shortened to fit this page.)*
 
 ---
 
