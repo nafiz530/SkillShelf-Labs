@@ -74,7 +74,7 @@ Alternative subject: fix(login): require email before submit
 Why this type: it changes user-facing behavior (bug), so fix.
 ```
 
-*(Example output from a real run; no issue number was given, so the footer was left out instead of guessed.)*
+*(Illustrative example output; no issue number was given, so the footer was left out instead of guessed.)*
 
 ---
 
