@@ -37,6 +37,7 @@ Look for issues labeled `good first issue`, or browse the [ready-to-post idea li
    ```bash
    python scripts/validate_skills.py   # checks front matter and the raw link
    python scripts/build_index.py       # updates the tables, catalog.json and the gallery site
+   python scripts/skill_tests.py check # quality tests; then: python scripts/skill_tests.py cases
    ```
 7. **Commit, push, and open a Pull Request**:
    ```bash
@@ -63,7 +64,7 @@ Chains of skills live in [workflows/](workflows/README.md). A good workflow page
 - [ ] "Related skills" links to 2-3 skills that pair up
 - [ ] Tested with a real example
 - [ ] No private data, API keys, or copyrighted text
-- [ ] `python scripts/validate_skills.py`, `python scripts/build_index.py`, and `python scripts/check_sizes.py` all pass
+- [ ] `python scripts/validate_skills.py`, `python scripts/build_index.py`, `python scripts/check_sizes.py`, and `python scripts/skill_tests.py check` all pass
 
 ## Not accepted
 
