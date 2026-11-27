@@ -89,3 +89,7 @@ chore:
         - ".github/**"
         - "scripts/**"
         - "templates/**"
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file: "tests/**"
