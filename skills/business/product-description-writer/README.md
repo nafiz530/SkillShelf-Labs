@@ -90,7 +90,7 @@ heat retention is a property of ceramic generally, keep or
 soften if you want zero risk.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
