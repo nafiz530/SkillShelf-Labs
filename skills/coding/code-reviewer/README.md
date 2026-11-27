@@ -79,7 +79,7 @@ Fix first:
 Assumptions: plain Python 3, list input.
 ```
 
-*(Example output from a real run; shortened to fit this page.)*
+*(Illustrative example output; shortened to fit this page.)*
 
 ---
 
