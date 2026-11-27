@@ -81,7 +81,7 @@ A safer version: ^[0-9]{3}-[0-9]{4}$ is identical, and stricter
 in flavors where \d also matches non-ASCII digits.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
