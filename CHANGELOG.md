@@ -7,8 +7,32 @@ All notable changes to SkillShelf Labs are documented here. The format follows [
 ### Planned
 
 - Translations of the main README and guides (currently English only)
-- More skill categories when the current shelves fill up
+- Growing the newest shelves — data, career, marketing, teaching — with community skills
 - More documented workflows
+
+## [0.3.0] — 2026-11-27
+
+### Added
+
+- **The Wave 3 expansion: 10 new categories and 49 new skills (28 → 77, 16 shelves):**
+  - Data & Analytics: SQL Query Explainer, Spreadsheet Formula Helper, Data Cleaning Advisor, Chart Chooser, Data Storyteller
+  - Career & Job Hunt: Resume Bullet Rewriter, Cover Letter Writer, Interview Practice Coach, STAR Story Builder, LinkedIn About Writer, Cold Outreach Writer
+  - Marketing & SEO: SEO Meta Writer, Landing Page Copywriter, Social Post Calendar Builder, Ad Copy A/B Tester, Email Subject Line Tester, Keyword Cluster Builder
+  - Teaching & Education: Lesson Plan Maker, Rubric Builder, Homework Feedback Writer, Reading Level Adjuster, Syllabus Outliner
+  - Developer Extras: API Reference Writer, Changelog Generator, Bug Repro Writer, Log Analyzer, Dependency Upgrade Advisor, Release Notes Writer
+  - Creative & Story: Story Idea Generator, Character Voice Builder, Worldbuilding Questions, Poem Polisher, Plot Hole Detector
+  - Money & Admin: Personal Budget Builder, Invoice Draft Writer, Price Quote Writer, Subscription Audit Helper, Bill Split Planner
+  - Health & Lifestyle: Meal Prep Planner, Beginner Workout Builder, Habit System Builder, Travel Itinerary Planner
+  - Documents & Legal-Lite: Terms Simplifier, Contract Red-Flag Scanner, Policy First Draft, Privacy Notice Writer
+  - Localization: Translation Workflow, Glossary Builder, README Localizer
+- **4 new workflows:** Clean-Chart-Tell, STAR to Offer, Merge to Release, Keyword to Landing Page (8 total under `workflows/`)
+- **Tooling for the new shelves:** `build_index.py`, `validate_skills.py`, `new_skill.py`, the PR auto-labeler, and the gallery's category colors all recognize the 10 new categories
+- **Founder presence:** a "Meet the Maker" section in the README with a designed profile card (`assets/maker-card.svg`), a new `ABOUT.md` profile page, a maker card on the gallery homepage, a full About page at `about.html`, and maker credit in both footers
+- `roadmap/NEXT-CATEGORIES-SKILLS.md` — the expansion plan that this release executed
+
+### Changed
+
+- The root README's category table now lists all 16 shelves; the skill library table, `catalog.json`, and the gallery site regenerate from the same 77-skill index
 
 ## [0.2.0] — 2026-11-26
 
