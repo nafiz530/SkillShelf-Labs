@@ -88,7 +88,7 @@ Tweak list: subject detail (one more prop), light (hour of
 day), style (medium).
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
