@@ -62,7 +62,7 @@ Product: math tutoring for class 9-10; platform: Facebook; variable: which hook 
 > Test variable: the hook's angle — student pain vs parent outcome.
 > Variant A: Math going sideways this term? 20-minute daily fixes work.
 > Variant B: See your child's math grade change before the December exams.
-> Hold constant: same creative, same audience (parents 35-50, Rajshahi + Dhaka), same budget per variant, same landing page.
+> Hold constant: same creative, same audience (parents 35-50, Dhaka + Chattogram), same budget per variant, same landing page.
 > Readout rule: judge by booked trial sessions after a 7-day minimum; click-through is a hint, not the verdict.
 
 ---
