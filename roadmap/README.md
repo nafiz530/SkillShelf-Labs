@@ -70,6 +70,7 @@ Each stage ends with one small project. Already comfortable with prompts? Skim S
 - 🧠 Write advanced skills: code review, test generation, research and analysis
 - 👀 Help review other people's skills
 - 🌍 Translate a skill into your language
+- 🚀 Stock the next shelves — see the [next-run plan](NEXT-CATEGORIES-SKILLS.md): 10 new categories, 45+ planned skills
 
 ## 📚 Keep learning
 
