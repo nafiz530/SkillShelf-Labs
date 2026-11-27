@@ -74,7 +74,12 @@ def check_skill(folder):
 
 
 def main():
-    known = {"coding", "writing", "learning", "productivity", "video-and-media", "business"}
+    known = {
+        "coding", "writing", "learning", "productivity", "video-and-media", "business",
+        "data-and-analytics", "career", "marketing-and-seo", "teaching",
+        "developer-extras", "creative-and-story", "money-and-admin",
+        "health-and-lifestyle", "documents", "localization",
+    }
     failed, count = 0, 0
     for cat in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
         if cat.name not in known:
