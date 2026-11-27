@@ -95,7 +95,7 @@ Check yourself:
 format; 2. the other program's internals.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
