@@ -84,7 +84,7 @@ Reality check: this buys survival conversation, not fluency;
 3 hours a week means listening practice is your multiplier.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
