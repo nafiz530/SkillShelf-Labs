@@ -29,7 +29,7 @@ SkillShelf Labs is a free, open-source library of AI skills: small, reusable ins
 
 <p align="center">
   <a href="ABOUT.md" title="Read the full profile">
-    <img src="assets/maker-card.svg" alt="Md. Nafiz — Student of Class 10, Masjid Mission Academy (School & College), Rajshahi, Bangladesh. Founder of SkillShelf Labs." width="620">
+    <img src="assets/maker-card.svg" alt="Md. Nafiz — Founder and curator of SkillShelf Labs, from Bangladesh." width="620">
   </a>
 </p>
 
@@ -37,13 +37,13 @@ SkillShelf Labs is a free, open-source library of AI skills: small, reusable ins
 
 [![Coding](https://img.shields.io/badge/Coding-1F6FEB?style=for-the-badge)](#-meet-the-maker)
 [![Designing](https://img.shields.io/badge/Designing-8B5CF6?style=for-the-badge)](#-meet-the-maker)
-[![Artificial%20Intelligence%20%28AI%29-EC4899?style=for-the-badge)](#-meet-the-maker)
-[![Emerging%20Tech-10B981?style=for-the-badge)](#-meet-the-maker)
-[![Bangladesh-26A69A?style=for-the-badge&label=Rajshahi%2C%20](https://img.shields.io/badge/Rajshahi%2C%20Bangladesh-26A69A?style=for-the-badge)](#-meet-the-maker)
+[![AI](https://img.shields.io/badge/Artificial%20Intelligence%20%28AI%29-EC4899?style=for-the-badge)](#-meet-the-maker)
+[![Emerging Tech](https://img.shields.io/badge/Emerging%20Tech-10B981?style=for-the-badge)](#-meet-the-maker)
+[![Bangladesh](https://img.shields.io/badge/Bangladesh-26A69A?style=for-the-badge)](#-meet-the-maker)
 
 </div>
 
-> **Md. Nafiz** — Student of Class 10, Masjid Mission Academy (School & College), Rajshahi, Bangladesh.
+> **Md. Nafiz** — Founder and curator of SkillShelf Labs, from Bangladesh.
 >
 > Md. Nafiz is a young, self-driven learner with a strong interest in **Coding, Designing, Artificial Intelligence (AI), and the practical applications of emerging technologies.**
 >
@@ -134,86 +134,88 @@ Every skill is labeled ![Beginner](https://img.shields.io/badge/Beginner-brightg
 
 ## ⭐ Skill library
 
+Every skill's raw `SKILL.md` link is on its own page, in the [gallery](https://nafiz530.github.io/SkillShelf-Labs/), and in [`catalog.json`](catalog.json).
+
 <!-- SKILLS:START -->
-| Skill | Category | Level | Get it |
-|-------|----------|:-----:|:------:|
-| 💬 [Customer Reply Helper](skills/business/customer-reply-helper/README.md) | Business | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/customer-reply-helper/SKILL.md) |
-| 🛒 [Product Description Writer](skills/business/product-description-writer/README.md) | Business | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/product-description-writer/SKILL.md) |
-| 📊 [Research Brief](skills/business/research-brief/README.md) | Business | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/research-brief/SKILL.md) |
-| 🔬 [Research Workflow](skills/business/research-workflow/README.md) | Business | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/business/research-workflow/SKILL.md) |
-| 📨 [Cold Outreach Writer](skills/career/cold-outreach-writer/README.md) | Career & Job Hunt | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/cold-outreach-writer/SKILL.md) |
-| ✉️ [Cover Letter Writer](skills/career/cover-letter-writer/README.md) | Career & Job Hunt | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/cover-letter-writer/SKILL.md) |
-| 🎤 [Interview Practice Coach](skills/career/interview-practice-coach/README.md) | Career & Job Hunt | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/interview-practice-coach/SKILL.md) |
-| 🔗 [LinkedIn About Writer](skills/career/linkedin-about-writer/README.md) | Career & Job Hunt | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/linkedin-about-writer/SKILL.md) |
-| 📄 [Resume Bullet Rewriter](skills/career/resume-bullet-rewriter/README.md) | Career & Job Hunt | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/resume-bullet-rewriter/SKILL.md) |
-| ⭐ [STAR Story Builder](skills/career/star-story-builder/README.md) | Career & Job Hunt | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/career/star-story-builder/SKILL.md) |
-| ⛓️ [Code Review Pipeline](skills/coding/code-review-pipeline/README.md) | Coding | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/code-review-pipeline/SKILL.md) |
-| 🔍 [Code Reviewer](skills/coding/code-reviewer/README.md) | Coding | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/code-reviewer/SKILL.md) |
-| 🧾 [Commit Message Writer](skills/coding/commit-message-writer/README.md) | Coding | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/commit-message-writer/SKILL.md) |
-| 🐞 [Explain an Error](skills/coding/explain-error/README.md) | Coding | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/explain-error/SKILL.md) |
-| 🌿 [Git Helper](skills/coding/git-helper/README.md) | Coding | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/git-helper/SKILL.md) |
-| 📝 [README Writer](skills/coding/readme-writer/README.md) | Coding | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/readme-writer/SKILL.md) |
-| 🔎 [Regex Explainer](skills/coding/regex-explainer/README.md) | Coding | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/regex-explainer/SKILL.md) |
-| 🧪 [Test Writer](skills/coding/test-writer/README.md) | Coding | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/coding/test-writer/SKILL.md) |
-| 🗣️ [Character Voice Builder](skills/creative-and-story/character-voice-builder/README.md) | Creative & Story | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/character-voice-builder/SKILL.md) |
-| 🕵️ [Plot Hole Detector](skills/creative-and-story/plot-hole-detector/README.md) | Creative & Story | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/plot-hole-detector/SKILL.md) |
-| 🖋️ [Poem Polisher](skills/creative-and-story/poem-polisher/README.md) | Creative & Story | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/poem-polisher/SKILL.md) |
-| ✨ [Story Idea Generator](skills/creative-and-story/story-idea-generator/README.md) | Creative & Story | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/story-idea-generator/SKILL.md) |
-| 🏰 [Worldbuilding Questions](skills/creative-and-story/worldbuilding-questions/README.md) | Creative & Story | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/creative-and-story/worldbuilding-questions/SKILL.md) |
-| 📊 [Chart Chooser](skills/data-and-analytics/chart-chooser/README.md) | Data & Analytics | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/chart-chooser/SKILL.md) |
-| 🧽 [Data Cleaning Advisor](skills/data-and-analytics/data-cleaning-advisor/README.md) | Data & Analytics | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/data-cleaning-advisor/SKILL.md) |
-| 📖 [Data Storyteller](skills/data-and-analytics/data-storyteller/README.md) | Data & Analytics | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/data-storyteller/SKILL.md) |
-| 🧮 [Spreadsheet Formula Helper](skills/data-and-analytics/spreadsheet-formula-helper/README.md) | Data & Analytics | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/spreadsheet-formula-helper/SKILL.md) |
-| 🗄️ [SQL Query Explainer](skills/data-and-analytics/sql-query-explainer/README.md) | Data & Analytics | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/data-and-analytics/sql-query-explainer/SKILL.md) |
-| 🔌 [API Reference Writer](skills/developer-extras/api-reference-writer/README.md) | Developer Extras | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/api-reference-writer/SKILL.md) |
-| 🐛 [Bug Repro Writer](skills/developer-extras/bug-repro-writer/README.md) | Developer Extras | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/bug-repro-writer/SKILL.md) |
-| ⚙️ [Changelog Generator](skills/developer-extras/changelog-generator/README.md) | Developer Extras | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/changelog-generator/SKILL.md) |
-| ⬆️ [Dependency Upgrade Advisor](skills/developer-extras/dependency-upgrade-advisor/README.md) | Developer Extras | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/dependency-upgrade-advisor/SKILL.md) |
-| 📟 [Log Analyzer](skills/developer-extras/log-analyzer/README.md) | Developer Extras | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/log-analyzer/SKILL.md) |
-| 🚀 [Release Notes Writer](skills/developer-extras/release-notes-writer/README.md) | Developer Extras | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/developer-extras/release-notes-writer/SKILL.md) |
-| 🚩 [Contract Red-Flag Scanner](skills/documents/contract-red-flag-scanner/README.md) | Documents & Legal-Lite | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/contract-red-flag-scanner/SKILL.md) |
-| 🏛️ [Policy First Draft](skills/documents/policy-first-draft/README.md) | Documents & Legal-Lite | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/policy-first-draft/SKILL.md) |
-| 🔒 [Privacy Notice Writer](skills/documents/privacy-notice-writer/README.md) | Documents & Legal-Lite | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/privacy-notice-writer/SKILL.md) |
-| 📕 [Terms Simplifier](skills/documents/terms-simplifier/README.md) | Documents & Legal-Lite | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/documents/terms-simplifier/SKILL.md) |
-| 🏋️ [Beginner Workout Builder](skills/health-and-lifestyle/beginner-workout-builder/README.md) | Health & Lifestyle | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/beginner-workout-builder/SKILL.md) |
-| 🌱 [Habit System Builder](skills/health-and-lifestyle/habit-system-builder/README.md) | Health & Lifestyle | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/habit-system-builder/SKILL.md) |
-| 🍽️ [Meal Prep Planner](skills/health-and-lifestyle/meal-prep-planner/README.md) | Health & Lifestyle | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/meal-prep-planner/SKILL.md) |
-| 🧭 [Travel Itinerary Planner](skills/health-and-lifestyle/travel-itinerary-planner/README.md) | Health & Lifestyle | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/health-and-lifestyle/travel-itinerary-planner/SKILL.md) |
-| 💡 [Explain Like I'm New](skills/learning/explain-like-im-new/README.md) | Learning | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/explain-like-im-new/SKILL.md) |
-| 🃏 [Quiz & Flashcard Maker](skills/learning/quiz-flashcard-maker/README.md) | Learning | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/quiz-flashcard-maker/SKILL.md) |
-| 🗓️ [Study Plan Maker](skills/learning/study-plan-maker/README.md) | Learning | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/learning/study-plan-maker/SKILL.md) |
-| 🗂️ [Glossary Builder](skills/localization/glossary-builder/README.md) | Localization | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/glossary-builder/SKILL.md) |
-| 🌐 [README Localizer](skills/localization/readme-localizer/README.md) | Localization | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/readme-localizer/SKILL.md) |
-| 🌍 [Translation Workflow](skills/localization/translation-workflow/README.md) | Localization | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/localization/translation-workflow/SKILL.md) |
-| 🔀 [Ad Copy A/B Tester](skills/marketing-and-seo/ad-copy-ab-tester/README.md) | Marketing & SEO | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/ad-copy-ab-tester/SKILL.md) |
-| 🔑 [Keyword Cluster Builder](skills/marketing-and-seo/keyword-cluster-builder/README.md) | Marketing & SEO | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/keyword-cluster-builder/SKILL.md) |
-| 🧲 [Landing Page Copywriter](skills/marketing-and-seo/landing-page-copywriter/README.md) | Marketing & SEO | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/landing-page-copywriter/SKILL.md) |
-| 🔖 [SEO Meta Writer](skills/marketing-and-seo/seo-meta-writer/README.md) | Marketing & SEO | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/seo-meta-writer/SKILL.md) |
-| 🗓️ [Social Post Calendar Builder](skills/marketing-and-seo/social-calendar-builder/README.md) | Marketing & SEO | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/social-calendar-builder/SKILL.md) |
-| 📮 [Email Subject Line Tester](skills/marketing-and-seo/subject-line-tester/README.md) | Marketing & SEO | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/marketing-and-seo/subject-line-tester/SKILL.md) |
-| ➗ [Bill Split Planner](skills/money-and-admin/bill-split-planner/README.md) | Money & Admin | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/bill-split-planner/SKILL.md) |
-| 🧾 [Invoice Draft Writer](skills/money-and-admin/invoice-draft-writer/README.md) | Money & Admin | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/invoice-draft-writer/SKILL.md) |
-| 💵 [Personal Budget Builder](skills/money-and-admin/personal-budget-builder/README.md) | Money & Admin | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/personal-budget-builder/SKILL.md) |
-| 🏷️ [Price Quote Writer](skills/money-and-admin/price-quote-writer/README.md) | Money & Admin | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/price-quote-writer/SKILL.md) |
-| 🔁 [Subscription Audit Helper](skills/money-and-admin/subscription-audit-helper/README.md) | Money & Admin | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/money-and-admin/subscription-audit-helper/SKILL.md) |
-| ⚖️ [Decision Helper](skills/productivity/decision-helper/README.md) | Productivity | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/decision-helper/SKILL.md) |
-| 🧹 [Meeting Notes Cleaner](skills/productivity/meeting-notes-cleaner/README.md) | Productivity | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/meeting-notes-cleaner/SKILL.md) |
-| 📋 [Task Planner](skills/productivity/task-planner/README.md) | Productivity | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/task-planner/SKILL.md) |
-| 🔄 [Weekly Review Workflow](skills/productivity/weekly-review-workflow/README.md) | Productivity | ![Advanced](https://img.shields.io/badge/Advanced-red) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/productivity/weekly-review-workflow/SKILL.md) |
-| 📝 [Homework Feedback Writer](skills/teaching/homework-feedback-writer/README.md) | Teaching & Education | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/homework-feedback-writer/SKILL.md) |
-| 📋 [Lesson Plan Maker](skills/teaching/lesson-plan-maker/README.md) | Teaching & Education | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/lesson-plan-maker/SKILL.md) |
-| 📚 [Reading Level Adjuster](skills/teaching/reading-level-adjuster/README.md) | Teaching & Education | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/reading-level-adjuster/SKILL.md) |
-| 🏅 [Rubric Builder](skills/teaching/rubric-builder/README.md) | Teaching & Education | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/rubric-builder/SKILL.md) |
-| 🗺️ [Syllabus Outliner](skills/teaching/syllabus-outliner/README.md) | Teaching & Education | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/teaching/syllabus-outliner/SKILL.md) |
-| 🎥 [AI Video Prompt Builder](skills/video-and-media/ai-video-prompt-builder/README.md) | Video & Media | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/ai-video-prompt-builder/SKILL.md) |
-| 🖼️ [Image Prompt Builder](skills/video-and-media/image-prompt-builder/README.md) | Video & Media | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/image-prompt-builder/SKILL.md) |
-| 🎙️ [Video Script Writer](skills/video-and-media/video-script-writer/README.md) | Video & Media | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/video-script-writer/SKILL.md) |
-| 🏷️ [Video Title & Description Writer](skills/video-and-media/video-title-writer/README.md) | Video & Media | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/video-and-media/video-title-writer/SKILL.md) |
-| 📄 [Document Summarizer](skills/writing/document-summarizer/README.md) | Writing | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/document-summarizer/SKILL.md) |
-| ✉️ [Email Writer](skills/writing/email-writer/README.md) | Writing | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/email-writer/SKILL.md) |
-| 🗞️ [Headline Generator](skills/writing/headline-generator/README.md) | Writing | ![Intermediate](https://img.shields.io/badge/Intermediate-orange) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/headline-generator/SKILL.md) |
-| ✒️ [Proofreader](skills/writing/proofreader/README.md) | Writing | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/proofreader/SKILL.md) |
-| 🎭 [Tone Rewriter](skills/writing/tone-rewriter/README.md) | Writing | ![Beginner](https://img.shields.io/badge/Beginner-brightgreen) | [📥 SKILL.md](https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/main/skills/writing/tone-rewriter/SKILL.md) |
+| Skill | Category | Level |
+|-------|----------|:-----:|
+| 💬 [Customer Reply Helper](skills/business/customer-reply-helper/README.md) | Business | 🟠 Intermediate |
+| 🛒 [Product Description Writer](skills/business/product-description-writer/README.md) | Business | 🟠 Intermediate |
+| 📊 [Research Brief](skills/business/research-brief/README.md) | Business | 🟠 Intermediate |
+| 🔬 [Research Workflow](skills/business/research-workflow/README.md) | Business | 🔴 Advanced |
+| 📨 [Cold Outreach Writer](skills/career/cold-outreach-writer/README.md) | Career & Job Hunt | 🟠 Intermediate |
+| ✉️ [Cover Letter Writer](skills/career/cover-letter-writer/README.md) | Career & Job Hunt | 🟢 Beginner |
+| 🎤 [Interview Practice Coach](skills/career/interview-practice-coach/README.md) | Career & Job Hunt | 🟠 Intermediate |
+| 🔗 [LinkedIn About Writer](skills/career/linkedin-about-writer/README.md) | Career & Job Hunt | 🟠 Intermediate |
+| 📄 [Resume Bullet Rewriter](skills/career/resume-bullet-rewriter/README.md) | Career & Job Hunt | 🟠 Intermediate |
+| ⭐ [STAR Story Builder](skills/career/star-story-builder/README.md) | Career & Job Hunt | 🟠 Intermediate |
+| ⛓️ [Code Review Pipeline](skills/coding/code-review-pipeline/README.md) | Coding | 🔴 Advanced |
+| 🔍 [Code Reviewer](skills/coding/code-reviewer/README.md) | Coding | 🟠 Intermediate |
+| 🧾 [Commit Message Writer](skills/coding/commit-message-writer/README.md) | Coding | 🟠 Intermediate |
+| 🐞 [Explain an Error](skills/coding/explain-error/README.md) | Coding | 🟢 Beginner |
+| 🌿 [Git Helper](skills/coding/git-helper/README.md) | Coding | 🟠 Intermediate |
+| 📝 [README Writer](skills/coding/readme-writer/README.md) | Coding | 🟢 Beginner |
+| 🔎 [Regex Explainer](skills/coding/regex-explainer/README.md) | Coding | 🔴 Advanced |
+| 🧪 [Test Writer](skills/coding/test-writer/README.md) | Coding | 🟠 Intermediate |
+| 🗣️ [Character Voice Builder](skills/creative-and-story/character-voice-builder/README.md) | Creative & Story | 🟠 Intermediate |
+| 🕵️ [Plot Hole Detector](skills/creative-and-story/plot-hole-detector/README.md) | Creative & Story | 🔴 Advanced |
+| 🖋️ [Poem Polisher](skills/creative-and-story/poem-polisher/README.md) | Creative & Story | 🟠 Intermediate |
+| ✨ [Story Idea Generator](skills/creative-and-story/story-idea-generator/README.md) | Creative & Story | 🟢 Beginner |
+| 🏰 [Worldbuilding Questions](skills/creative-and-story/worldbuilding-questions/README.md) | Creative & Story | 🟠 Intermediate |
+| 📊 [Chart Chooser](skills/data-and-analytics/chart-chooser/README.md) | Data & Analytics | 🟢 Beginner |
+| 🧽 [Data Cleaning Advisor](skills/data-and-analytics/data-cleaning-advisor/README.md) | Data & Analytics | 🟠 Intermediate |
+| 📖 [Data Storyteller](skills/data-and-analytics/data-storyteller/README.md) | Data & Analytics | 🟠 Intermediate |
+| 🧮 [Spreadsheet Formula Helper](skills/data-and-analytics/spreadsheet-formula-helper/README.md) | Data & Analytics | 🟢 Beginner |
+| 🗄️ [SQL Query Explainer](skills/data-and-analytics/sql-query-explainer/README.md) | Data & Analytics | 🟢 Beginner |
+| 🔌 [API Reference Writer](skills/developer-extras/api-reference-writer/README.md) | Developer Extras | 🟠 Intermediate |
+| 🐛 [Bug Repro Writer](skills/developer-extras/bug-repro-writer/README.md) | Developer Extras | 🟠 Intermediate |
+| ⚙️ [Changelog Generator](skills/developer-extras/changelog-generator/README.md) | Developer Extras | 🟢 Beginner |
+| ⬆️ [Dependency Upgrade Advisor](skills/developer-extras/dependency-upgrade-advisor/README.md) | Developer Extras | 🔴 Advanced |
+| 📟 [Log Analyzer](skills/developer-extras/log-analyzer/README.md) | Developer Extras | 🟠 Intermediate |
+| 🚀 [Release Notes Writer](skills/developer-extras/release-notes-writer/README.md) | Developer Extras | 🟢 Beginner |
+| 🚩 [Contract Red-Flag Scanner](skills/documents/contract-red-flag-scanner/README.md) | Documents & Legal-Lite | 🔴 Advanced |
+| 🏛️ [Policy First Draft](skills/documents/policy-first-draft/README.md) | Documents & Legal-Lite | 🟠 Intermediate |
+| 🔒 [Privacy Notice Writer](skills/documents/privacy-notice-writer/README.md) | Documents & Legal-Lite | 🟠 Intermediate |
+| 📕 [Terms Simplifier](skills/documents/terms-simplifier/README.md) | Documents & Legal-Lite | 🟠 Intermediate |
+| 🏋️ [Beginner Workout Builder](skills/health-and-lifestyle/beginner-workout-builder/README.md) | Health & Lifestyle | 🟢 Beginner |
+| 🌱 [Habit System Builder](skills/health-and-lifestyle/habit-system-builder/README.md) | Health & Lifestyle | 🟠 Intermediate |
+| 🍽️ [Meal Prep Planner](skills/health-and-lifestyle/meal-prep-planner/README.md) | Health & Lifestyle | 🟢 Beginner |
+| 🧭 [Travel Itinerary Planner](skills/health-and-lifestyle/travel-itinerary-planner/README.md) | Health & Lifestyle | 🟠 Intermediate |
+| 💡 [Explain Like I'm New](skills/learning/explain-like-im-new/README.md) | Learning | 🟢 Beginner |
+| 🃏 [Quiz & Flashcard Maker](skills/learning/quiz-flashcard-maker/README.md) | Learning | 🟢 Beginner |
+| 🗓️ [Study Plan Maker](skills/learning/study-plan-maker/README.md) | Learning | 🟢 Beginner |
+| 🗂️ [Glossary Builder](skills/localization/glossary-builder/README.md) | Localization | 🟠 Intermediate |
+| 🌐 [README Localizer](skills/localization/readme-localizer/README.md) | Localization | 🟠 Intermediate |
+| 🌍 [Translation Workflow](skills/localization/translation-workflow/README.md) | Localization | 🔴 Advanced |
+| 🔀 [Ad Copy A/B Tester](skills/marketing-and-seo/ad-copy-ab-tester/README.md) | Marketing & SEO | 🟠 Intermediate |
+| 🔑 [Keyword Cluster Builder](skills/marketing-and-seo/keyword-cluster-builder/README.md) | Marketing & SEO | 🟠 Intermediate |
+| 🧲 [Landing Page Copywriter](skills/marketing-and-seo/landing-page-copywriter/README.md) | Marketing & SEO | 🟠 Intermediate |
+| 🔖 [SEO Meta Writer](skills/marketing-and-seo/seo-meta-writer/README.md) | Marketing & SEO | 🟢 Beginner |
+| 🗓️ [Social Post Calendar Builder](skills/marketing-and-seo/social-calendar-builder/README.md) | Marketing & SEO | 🟠 Intermediate |
+| 📮 [Email Subject Line Tester](skills/marketing-and-seo/subject-line-tester/README.md) | Marketing & SEO | 🟢 Beginner |
+| ➗ [Bill Split Planner](skills/money-and-admin/bill-split-planner/README.md) | Money & Admin | 🟢 Beginner |
+| 🧾 [Invoice Draft Writer](skills/money-and-admin/invoice-draft-writer/README.md) | Money & Admin | 🟢 Beginner |
+| 💵 [Personal Budget Builder](skills/money-and-admin/personal-budget-builder/README.md) | Money & Admin | 🟢 Beginner |
+| 🏷️ [Price Quote Writer](skills/money-and-admin/price-quote-writer/README.md) | Money & Admin | 🟠 Intermediate |
+| 🔁 [Subscription Audit Helper](skills/money-and-admin/subscription-audit-helper/README.md) | Money & Admin | 🟢 Beginner |
+| ⚖️ [Decision Helper](skills/productivity/decision-helper/README.md) | Productivity | 🟠 Intermediate |
+| 🧹 [Meeting Notes Cleaner](skills/productivity/meeting-notes-cleaner/README.md) | Productivity | 🟢 Beginner |
+| 📋 [Task Planner](skills/productivity/task-planner/README.md) | Productivity | 🟢 Beginner |
+| 🔄 [Weekly Review Workflow](skills/productivity/weekly-review-workflow/README.md) | Productivity | 🔴 Advanced |
+| 📝 [Homework Feedback Writer](skills/teaching/homework-feedback-writer/README.md) | Teaching & Education | 🟠 Intermediate |
+| 📋 [Lesson Plan Maker](skills/teaching/lesson-plan-maker/README.md) | Teaching & Education | 🟢 Beginner |
+| 📚 [Reading Level Adjuster](skills/teaching/reading-level-adjuster/README.md) | Teaching & Education | 🟢 Beginner |
+| 🏅 [Rubric Builder](skills/teaching/rubric-builder/README.md) | Teaching & Education | 🟠 Intermediate |
+| 🗺️ [Syllabus Outliner](skills/teaching/syllabus-outliner/README.md) | Teaching & Education | 🟠 Intermediate |
+| 🎥 [AI Video Prompt Builder](skills/video-and-media/ai-video-prompt-builder/README.md) | Video & Media | 🟠 Intermediate |
+| 🖼️ [Image Prompt Builder](skills/video-and-media/image-prompt-builder/README.md) | Video & Media | 🟠 Intermediate |
+| 🎙️ [Video Script Writer](skills/video-and-media/video-script-writer/README.md) | Video & Media | 🟢 Beginner |
+| 🏷️ [Video Title & Description Writer](skills/video-and-media/video-title-writer/README.md) | Video & Media | 🟢 Beginner |
+| 📄 [Document Summarizer](skills/writing/document-summarizer/README.md) | Writing | 🟢 Beginner |
+| ✉️ [Email Writer](skills/writing/email-writer/README.md) | Writing | 🟢 Beginner |
+| 🗞️ [Headline Generator](skills/writing/headline-generator/README.md) | Writing | 🟠 Intermediate |
+| ✒️ [Proofreader](skills/writing/proofreader/README.md) | Writing | 🟢 Beginner |
+| 🎭 [Tone Rewriter](skills/writing/tone-rewriter/README.md) | Writing | 🟢 Beginner |
 <!-- SKILLS:END -->
 
 The library keeps growing — [ideas](community/good-first-issues.md) and [contributions](CONTRIBUTING.md) are welcome, and multi-step skills and skill chains are especially valued.
