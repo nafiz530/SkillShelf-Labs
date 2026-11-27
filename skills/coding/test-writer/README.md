@@ -80,7 +80,7 @@ How to run: pytest -q
 Not covered: behavior when input is a generator (needs a list() call first).
 ```
 
-*(Example output from a real run; the exception type matches the code as written.)*
+*(Illustrative example output; the exception type matches the code as written.)*
 
 ---
 
