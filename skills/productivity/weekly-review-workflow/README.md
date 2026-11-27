@@ -98,7 +98,7 @@ The week in one sentence: you shipped well and tired
 yourself out fixing the same bug twice.
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
