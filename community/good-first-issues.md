@@ -4,17 +4,17 @@ Ten ready-to-post contribution ideas, each scoped for one sitting. Maintainers: 
 
 > These are **ideas with a clear scope**, not open requests — if the shelf is already stocked when you read this, the idea has been picked up. The list is re-cut after each big batch of skills.
 
-## 1. Add a skill: `changelog-writer` (Coding)
+## 1. Add a skill: `pivot-table-helper` (Data & Analytics)
 
-**Scope:** turns a list of commits (or a milestone's merged PRs) into a user-facing changelog in Keep-a-Changelog style — Added / Changed / Fixed — skipping internal noise.
-**Files:** new folder `skills/coding/changelog-writer/`.
-**Level:** Beginner. `[good first issue, skill idea, coding]`
+**Scope:** turns a flat table description into a pivot-table recipe — rows, columns, values, filters — plus the Sheets/Excel clicks, and when a formula beats a pivot.
+**Files:** new folder `skills/data-and-analytics/pivot-table-helper/`.
+**Level:** Beginner. `[good first issue, skill idea, data and analytics]`
 
-## 2. Add a skill: `sql-explainer` (Coding)
+## 2. Add a skill: `email-drip-planner` (Marketing & SEO)
 
-**Scope:** explains a SQL query step by step (each clause, what it filters or joins), flags expensive patterns (SELECT *, N+1 joins, missing indexes), and offers a tidier rewrite.
-**Files:** new folder `skills/coding/sql-explainer/`.
-**Level:** Intermediate. `[good first issue, skill idea, coding]`
+**Scope:** turns a funnel goal into a 3-5 email drip sequence: triggers, delays, each email's one job, and the stop condition (unsubscribe or convert).
+**Files:** new folder `skills/marketing-and-seo/email-drip-planner/`.
+**Level:** Intermediate. `[good first issue, skill idea, marketing and seo]`
 
 ## 3. Add a skill: `blog-outline-builder` (Writing)
 
