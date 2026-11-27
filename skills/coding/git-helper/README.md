@@ -80,7 +80,7 @@ After a clean merge, git status shows "nothing to commit, working tree clean"
 on your branch, and the merge is in `git log --oneline -1` as a merge commit.
 ```
 
-*(Example output from a real run; the panic was handled kindly.)*
+*(Illustrative example output; the panic was handled kindly.)*
 
 ---
 
