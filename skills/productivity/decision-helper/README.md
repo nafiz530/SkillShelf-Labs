@@ -94,7 +94,7 @@ Your call: the numbers point one way; only you feel the
 weight of them.
 ```
 
-*(Example output from a real run; the salary flag shows the honest-unknowns rule.)*
+*(Illustrative example output; the salary flag shows the honest-unknowns rule.)*
 
 ---
 
