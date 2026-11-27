@@ -85,7 +85,7 @@ Notes: respectful-formal tone; no medical details included;
 "90% done" kept as-is — check that estimate before sending.
 ```
 
-*(Example output from a real run; the names are made up for this page.)*
+*(Illustrative example output; the names are made up for this page.)*
 
 ---
 
