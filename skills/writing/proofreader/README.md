@@ -82,7 +82,7 @@ logo and the new one will stay in use — the old one in legacy
 pages [sentence flagged above, not silently extended].
 ```
 
-*(Example output from a real run; spelling flagged because the draft gave only one data point.)*
+*(Illustrative example output; spelling flagged because the draft gave only one data point.)*
 
 ---
 
