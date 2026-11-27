@@ -85,7 +85,7 @@ Follow-ups: 1) move path check into helpers, 2) add a
 missing-file test, 3) pin the JSON schema version.
 ```
 
-*(Example output from a real run, shortened to fit this page.)*
+*(Illustrative example output, shortened to fit this page.)*
 
 ---
 
