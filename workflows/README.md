@@ -4,7 +4,7 @@
 
 **Step-by-step combos that chain two or three skills into one result.**
 
-![Workflows](https://img.shields.io/badge/Documented%20workflows-4-blueviolet?style=for-the-badge)
+![Workflows](https://img.shields.io/badge/Documented%20workflows-8-blueviolet?style=for-the-badge)
 ![Skills](https://img.shields.io/badge/Any%20assistant-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-181717?style=for-the-badge)
 
 </div>
@@ -23,6 +23,10 @@ Each workflow below is a short guide: what it is for, which skills to load, the 
 | 🎬 [Script to Video Prompt](script-to-video-prompt.md) | Video Script Writer → AI Video Prompt Builder | Turning one idea into generated clips |
 | 🛡️ [Review Before Merge](review-before-merge.md) | Code Reviewer → Test Writer → Commit Message Writer | Shipping a change with confidence |
 | 🐞 [Fix and Verify](fix-and-verify.md) | Explain an Error → Test Writer | Fixing a bug so it never comes back |
+| 🗄️ [Clean, Chart, Tell](clean-chart-tell.md) | Data Cleaning Advisor → Chart Chooser → Data Storyteller | A messy table into a chart and a paragraph |
+| 🎯 [STAR to Offer](star-to-offer.md) | STAR Story Builder → Cover Letter Writer → Interview Practice Coach | One job application, done properly |
+| 🛠️ [Merge to Release](merge-to-release.md) | Changelog Generator → Release Notes Writer → Commit Message Writer | Shipping a version with readable notes |
+| 📈 [Keyword to Landing Page](keyword-to-page.md) | Keyword Cluster Builder → Landing Page Copywriter → SEO Meta Writer | One product page, from intent down |
 
 ## 🧭 How to run a workflow
 
