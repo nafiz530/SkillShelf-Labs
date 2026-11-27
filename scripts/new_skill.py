@@ -23,6 +23,16 @@ CATEGORIES = {
     "productivity": ("⚡", "Productivity", "orange"),
     "video-and-media": ("🎬", "Video %26 Media", "purple"),
     "business": ("💼", "Business", "teal"),
+    "data-and-analytics": ("🗄️", "Data %26 Analytics", "0e7490"),
+    "career": ("🎯", "Career %26 Job Hunt", "b45309"),
+    "marketing-and-seo": ("📈", "Marketing %26 SEO", "d946ef"),
+    "teaching": ("🏫", "Teaching %26 Education", "7c3aed"),
+    "developer-extras": ("🧰", "Developer Extras", "3f3f46"),
+    "creative-and-story": ("🎨", "Creative %26 Story", "e11d48"),
+    "money-and-admin": ("💰", "Money %26 Admin", "ca8a04"),
+    "health-and-lifestyle": ("🧘", "Health %26 Lifestyle", "059669"),
+    "documents": ("📑", "Documents %26 Legal-Lite", "9a3412"),
+    "localization": ("🌍", "Localization", "0ea5e9"),
 }
 LEVELS = {"Beginner": "brightgreen", "Intermediate": "orange", "Advanced": "red"}
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
