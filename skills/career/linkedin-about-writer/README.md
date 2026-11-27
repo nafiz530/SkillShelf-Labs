@@ -54,7 +54,7 @@ Your background in, a working About section out: a hook first line, plain-Englis
 **📨 Input**
 
 ```text
-Class 10 student, into coding and design, made a school magazine, learning AI tools, want internships or mentorship.
+High-school student, into coding and design, made a school magazine, learning AI tools, want internships or mentorship.
 ```
 
 **📬 Output**
@@ -62,7 +62,7 @@ Class 10 student, into coding and design, made a school magazine, learning AI to
 > I build things for my school that usually fall to adults with budgets.
 > Right now that is the magazine — writing, layout, and the Sheets that keep its money honest. Before that, a science-club site and a lot of broken code that taught me more than the working kind.
 > I am learning AI tools by building with them: a small skill library, and prompts that do real work instead of party tricks.
-> Open to internships, collaborations, or a mentor who likes curious students. If you are building something — in Rajshahi or online — connect; I answer.
+> Open to internships, collaborations, or a mentor who likes curious students. If you are building something — near you or online — connect; I answer.
 
 ---
 
