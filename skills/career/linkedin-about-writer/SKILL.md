@@ -30,7 +30,7 @@ Respond with:
 - **Keyword line** — the search terms the section now carries
 
 ## Example
-**Input:** `Class 10 student, into coding and design, made a school magazine, learning AI tools, wa…`
+**Input:** `High-school student, into coding and design, made a school magazine, learning AI tools, wa…`
 **Output:** I build things for my school that usually fall to adults with budgets.
 
 ## Rules
