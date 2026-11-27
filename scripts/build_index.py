@@ -32,6 +32,16 @@ CATEGORIES = {
     "productivity": ("⚡", "Productivity", "orange"),
     "video-and-media": ("🎬", "Video & Media", "purple"),
     "business": ("💼", "Business", "teal"),
+    "data-and-analytics": ("🗄️", "Data & Analytics", "0e7490"),
+    "career": ("🎯", "Career & Job Hunt", "b45309"),
+    "marketing-and-seo": ("📈", "Marketing & SEO", "d946ef"),
+    "teaching": ("🏫", "Teaching & Education", "7c3aed"),
+    "developer-extras": ("🧰", "Developer Extras", "3f3f46"),
+    "creative-and-story": ("🎨", "Creative & Story", "e11d48"),
+    "money-and-admin": ("💰", "Money & Admin", "ca8a04"),
+    "health-and-lifestyle": ("🧘", "Health & Lifestyle", "059669"),
+    "documents": ("📑", "Documents & Legal-Lite", "9a3412"),
+    "localization": ("🌍", "Localization", "0ea5e9"),
 }
 LEVEL_COLORS = {"Beginner": "brightgreen", "Intermediate": "orange", "Advanced": "red"}
 
