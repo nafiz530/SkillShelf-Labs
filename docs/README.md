@@ -22,6 +22,7 @@ The site updates itself on the next `python scripts/build_index.py` run (locally
 | File | Purpose |
 |------|---------|
 | `index.html` | The whole site: styles, filters, search, and copy buttons, no external assets |
+| `about.html` | About the maker — Md. Nafiz, the founder and curator behind the library |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is, skipping Jekyll processing |
 
 The copy buttons use the Clipboard API with a fallback for older browsers, so they work on modern mobile and desktop.
