@@ -54,7 +54,7 @@ One character description in, a working voice sheet out: the voice's DNA (vocabu
 **📨 Input**
 
 ```text
-Character: 62-year-old night-shift laundromat owner, Rajshahi; keeps a tally of everything; suspects the machines judge him; wants his daughter to take over the shop.
+Character: 62-year-old night-shift laundromat owner, Khulna; keeps a tally of everything; suspects the machines judge him; wants his daughter to take over the shop.
 ```
 
 **📬 Output**
