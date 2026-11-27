@@ -28,7 +28,7 @@
 <!-- SKILLS:END -->
 
 > [!TIP]
-> **Ideas wanted:** changelog-writer, SQL query explainer, log-file triage. Browse the [good first issues](../../community/good-first-issues.md) for scoped ideas, or see [CONTRIBUTING.md](../../CONTRIBUTING.md) to add yours.
+> **Ideas wanted:** error-code tables, performance profiling notes, design-pattern explainer. Browse the [good first issues](../../community/good-first-issues.md) for scoped ideas, or see [CONTRIBUTING.md](../../CONTRIBUTING.md) to add yours.
 
 ---
 
