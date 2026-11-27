@@ -64,7 +64,7 @@ Email a local print shop owner about a school magazine partnership; I admired th
 > Hi — your community-photo calendar is the best thing on our street's walls; the clock-tower shot stopped me twice.
 > I edit my school magazine: 12 pages, a real print run, and a credit line on our back page we would be proud to give you.
 > Would you consider a small print discount for us this term? Happy to bring a copy by the shop either way.
-> — Nafiz, Masjid Mission Academy
+> — Nafiz
 > 
 > Why it works: the calendar detail proves it is not a blast; the ask is one term and tradable for credit.
 
