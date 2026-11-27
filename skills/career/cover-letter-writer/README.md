@@ -54,7 +54,7 @@ Paste the job post and your real background; get back a one-page cover letter th
 **📨 Input**
 
 ```text
-Job post: junior data assistant at an education NGO — Excel, data entry quality, weekly reports. Me: class 10 student, ran a school magazine, kept its budget in Sheets, made attendance charts.
+Job post: junior data assistant at an education NGO — Excel, data entry quality, weekly reports. Me: high-school student, ran a school magazine, kept its budget in Sheets, made attendance charts.
 ```
 
 **📬 Output**
