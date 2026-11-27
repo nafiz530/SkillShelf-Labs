@@ -5,7 +5,8 @@ Reads each skills/<category>/<skill>/README.md (title, tagline, level) and the
 SKILL.md front matter (description), then writes:
   - the skill tables in the root README and every category README
   - catalog.json: the machine-readable list of all skills
-  - docs/index.html: the gallery site's embedded catalog (between CATALOG
+  - docs/index.html and docs/about.html: the skill and shelf counts in the
+    page text, plus the gallery's embedded catalog (between CATALOG
     markers), so the site and the tables are generated from the same data
 
     python scripts/build_index.py           rewrite everything
@@ -24,6 +25,7 @@ RAW = "https://raw.githubusercontent.com/nafiz530/SkillShelf-Labs/refs/heads/mai
 REPO = "https://github.com/nafiz530/SkillShelf-Labs"
 CATALOG_PATH = ROOT / "catalog.json"
 SITE_PATH = ROOT / "docs" / "index.html"
+ABOUT_SITE_PATH = ROOT / "docs" / "about.html"
 
 CATEGORIES = {
     "coding": ("💻", "Coding", "blue"),
@@ -44,6 +46,7 @@ CATEGORIES = {
     "localization": ("🌍", "Localization", "0ea5e9"),
 }
 LEVEL_COLORS = {"Beginner": "brightgreen", "Intermediate": "orange", "Advanced": "red"}
+LEVEL_DOTS = {"Beginner": "🟢", "Intermediate": "🟠", "Advanced": "🔴"}
 
 
 def front_matter(text):
@@ -98,10 +101,12 @@ def category_table(items):
 
 
 def root_table(items):
-    rows = ["| Skill | Category | Level | Get it |", "|-------|----------|:-----:|:------:|"]
+    """Compact on purpose: the raw SKILL.md link lives on each skill page, in
+    the gallery, and in catalog.json, so the root README stays short."""
+    rows = ["| Skill | Category | Level |", "|-------|----------|:-----:|"]
     for s in items:
         cat = CATEGORIES.get(s["category"], ("", s["category"], ""))[1]
-        rows.append(f"| {s['emoji']} [{s['title']}](skills/{s['category']}/{s['slug']}/README.md) | {cat} | {badge_level(s['level'])} | [📥 SKILL.md]({s['raw']}) |")
+        rows.append(f"| {s['emoji']} [{s['title']}](skills/{s['category']}/{s['slug']}/README.md) | {cat} | {LEVEL_DOTS[s['level']]} {s['level']} |")
     return "\n".join(rows)
 
 
@@ -126,6 +131,7 @@ def build_catalog(items):
                 "tagline": s["tagline"],
                 "description": s["description"],
                 "level": s["level"],
+                "tags": sorted({s["category"], s["level"].lower(), *s["slug"].split("-")}),
                 "raw": s["raw"],
                 "page": f"{REPO}/blob/main/skills/{s['category']}/{s['slug']}/README.md",
             }
@@ -178,6 +184,15 @@ def main():
         outputs[SITE_PATH] = replace_block(site_text, "CATALOG", site_block, SITE_PATH)
     else:
         print("note: docs/index.html not found; the gallery site was not updated.")
+
+    if ABOUT_SITE_PATH.exists():
+        shelves = len({s["category"] for s in items})
+        about = ABOUT_SITE_PATH.read_text(encoding="utf-8")
+        about = re.sub(r"<b>\d+</b> skills curated", f"<b>{len(items)}</b> skills curated", about)
+        about = re.sub(r"<b>\d+</b> shelves stocked", f"<b>{shelves}</b> shelves stocked", about)
+        outputs[ABOUT_SITE_PATH] = about
+    if SITE_PATH in outputs:
+        outputs[SITE_PATH] = re.sub(r"copy \d+ ready-to-use", f"copy {len(items)} ready-to-use", outputs[SITE_PATH])
 
     stale = [p for p, t in outputs.items() if not p.exists() or p.read_text(encoding="utf-8") != t]
     if check:
