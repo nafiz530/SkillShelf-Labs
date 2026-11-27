@@ -82,3 +82,6 @@
 - name: "gallery"
   color: "0e8a16"
   description: "The GitHub Pages gallery site"
+- name: "tests"
+  color: "5319e7"
+  description: "Skill tests and eval cases"
