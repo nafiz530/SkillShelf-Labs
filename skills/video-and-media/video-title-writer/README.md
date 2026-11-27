@@ -96,7 +96,7 @@ Tags: slow laptop, speed up windows, windows performance,
 laptop cleaning, startup apps, temp folder
 ```
 
-*(Example output from a real run; timestamps are placeholders on purpose.)*
+*(Illustrative example output; timestamps are placeholders on purpose.)*
 
 ---
 
