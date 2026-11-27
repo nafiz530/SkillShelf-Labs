@@ -86,7 +86,7 @@ the post pays off in the first line.
 Safer: that one. Bolder: "Code you don't run still costs you money."
 ```
 
-*(Example output from a real run.)*
+*(Illustrative example output.)*
 
 ---
 
