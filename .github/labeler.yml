@@ -25,6 +25,46 @@ business:
   - changed-files:
       - any-glob-to-any-file: "skills/business/**"
 
+data and analytics:
+  - changed-files:
+      - any-glob-to-any-file: "skills/data-and-analytics/**"
+
+career:
+  - changed-files:
+      - any-glob-to-any-file: "skills/career/**"
+
+marketing and seo:
+  - changed-files:
+      - any-glob-to-any-file: "skills/marketing-and-seo/**"
+
+teaching:
+  - changed-files:
+      - any-glob-to-any-file: "skills/teaching/**"
+
+developer extras:
+  - changed-files:
+      - any-glob-to-any-file: "skills/developer-extras/**"
+
+creative and story:
+  - changed-files:
+      - any-glob-to-any-file: "skills/creative-and-story/**"
+
+money and admin:
+  - changed-files:
+      - any-glob-to-any-file: "skills/money-and-admin/**"
+
+health and lifestyle:
+  - changed-files:
+      - any-glob-to-any-file: "skills/health-and-lifestyle/**"
+
+documents:
+  - changed-files:
+      - any-glob-to-any-file: "skills/documents/**"
+
+localization:
+  - changed-files:
+      - any-glob-to-any-file: "skills/localization/**"
+
 workflow:
   - changed-files:
       - any-glob-to-any-file: "workflows/**"
