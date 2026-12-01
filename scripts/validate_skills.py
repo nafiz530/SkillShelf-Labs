@@ -9,6 +9,7 @@ For each skills/<category>/<skill>/ it checks:
     for this skill, a Level badge, and an example
 Standard library only. Exit code 1 if anything fails.
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -28,7 +29,13 @@ def front_matter(text):
     for line in m.group(1).splitlines():
         if ":" in line:
             k, v = line.split(":", 1)
-            data[k.strip()] = v.strip()
+            v = v.strip()
+            if v.startswith('"') and v.endswith('"'):
+                try:
+                    v = json.loads(v)
+                except ValueError:
+                    pass
+            data[k.strip()] = v
     return data
 
 
@@ -79,6 +86,8 @@ def main():
         "data-and-analytics", "career", "marketing-and-seo", "teaching",
         "developer-extras", "creative-and-story", "money-and-admin",
         "health-and-lifestyle", "documents", "localization",
+        "devops-and-cloud", "security-and-privacy", "ai-and-prompting", "design-and-ux",
+        "product-and-project", "support-and-sales",
     }
     failed, count = 0, 0
     for cat in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
