@@ -1,6 +1,6 @@
 ---
 name: research-brief
-description: Compresses scattered research notes into a one-page brief: the question, the findings grouped by theme, evidence quality, what is missing, and a recommendation with next steps. Use when the user has done research and needs to share or act on it.
+description: "Compresses scattered research notes into a one-page brief: the question, the findings grouped by theme, evidence quality, what is missing, and a recommendation with next steps. Use when the user has done research and needs to share or act on it."
 ---
 
 # Research Brief

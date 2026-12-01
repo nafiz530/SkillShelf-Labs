@@ -1,6 +1,6 @@
 ---
 name: homework-feedback-writer
-description: Writes feedback on submitted student work: what worked, the specific fixes that matter most, and the next step — kind in tone, specific in substance. Use when a teacher wants feedback drafts.
+description: "Writes feedback on submitted student work: what worked, the specific fixes that matter most, and the next step — kind in tone, specific in substance. Use when a teacher wants feedback drafts."
 ---
 
 # Homework Feedback Writer

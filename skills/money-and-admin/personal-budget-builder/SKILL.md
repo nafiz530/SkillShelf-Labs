@@ -1,6 +1,6 @@
 ---
 name: personal-budget-builder
-description: Turns income and spending habits into a simple zero-based monthly budget: fixed, needs, savings, and wants, with a first-week setup. Use when the user wants a budget they can actually keep.
+description: "Turns income and spending habits into a simple zero-based monthly budget: fixed, needs, savings, and wants, with a first-week setup. Use when the user wants a budget they can actually keep."
 ---
 
 # Personal Budget Builder

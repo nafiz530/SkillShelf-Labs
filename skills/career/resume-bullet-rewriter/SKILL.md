@@ -1,6 +1,6 @@
 ---
 name: resume-bullet-rewriter
-description: Rewrites resume bullets from duties into accomplishments: verb-led, specific, with measured results. Use when the user pastes resume bullets that read like a job description.
+description: "Rewrites resume bullets from duties into accomplishments: verb-led, specific, with measured results. Use when the user pastes resume bullets that read like a job description."
 ---
 
 # Resume Bullet Rewriter

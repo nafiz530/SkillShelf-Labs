@@ -10,6 +10,38 @@ All notable changes to SkillShelf Labs are documented here. The format follows [
 - Growing the newest shelves — data, career, marketing, teaching — with community skills
 - More documented workflows
 
+## [0.6.0] — 2026-11-29
+
+### Added
+
+- 123 more skills (477 to 600), 5 or 6 in each of the 22 categories, including more Beginner and Advanced skills for every shelf
+- Eval cases for all 600 skills in `tests/eval-cases.json`
+
+## [0.5.0] — 2026-11-29
+
+### Added
+
+- 200 more skills (277 to 477), spread across all 22 categories. Localization grows from 3 to 13 skills and Developer Extras from 6 to 16, and every other shelf gains 5 to 10 skills
+- Eval cases for all 477 skills in `tests/eval-cases.json`
+
+## [0.4.0] — 2026-11-28
+
+### Added
+
+- 200 new skills (77 to 277), 10 in each of 20 categories: Coding, DevOps & Cloud, Security & Privacy, AI & Prompting, Data & Analytics, Writing, Learning, Productivity, Business, Marketing & SEO, Career, Teaching, Creative & Story, Video & Media, Money & Admin, Health & Lifestyle, Documents, Design & UX, Product & Project, and Support & Sales
+- Six new categories with their own pages, labels, labeler rules and gallery colors: DevOps & Cloud, Security & Privacy, AI & Prompting, Design & UX, Product & Project, Support & Sales
+- Eval cases for all 277 skills in `tests/eval-cases.json`
+
+### Fixed
+
+- 31 skill descriptions (older and new) contained `: ` and were not valid YAML front matter, which strict parsers reject. They are now double-quoted, the validator and index builder read quoted values, and `skill_tests.py check` fails on the mistake
+
+### Changed
+
+- `build_index.py` now generates the root README's category table (between `CATEGORIES` markers) from the skills on disk, so counts can no longer drift
+- The full skill table in the root README sits in a collapsed section
+- Health, money, legal, tax and security skills say "informational only" in their descriptions and rules
+
 ## [0.3.1] — 2026-11-27
 
 ### Fixed

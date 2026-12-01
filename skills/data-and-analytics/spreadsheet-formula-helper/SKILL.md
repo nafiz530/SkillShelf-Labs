@@ -1,6 +1,6 @@
 ---
 name: spreadsheet-formula-helper
-description: Turns a goal described in plain words into a working Excel or Google Sheets formula, explains each part, and fixes #VALUE! and #REF! style errors. Use when the user describes a calculation or pastes a broken formula.
+description: "Turns a goal described in plain words into a working Excel or Google Sheets formula, explains each part, and fixes #VALUE! and #REF! style errors. Use when the user describes a calculation or pastes a broken formula."
 ---
 
 # Spreadsheet Formula Helper

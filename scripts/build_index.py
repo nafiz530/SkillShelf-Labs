@@ -44,6 +44,37 @@ CATEGORIES = {
     "health-and-lifestyle": ("🧘", "Health & Lifestyle", "059669"),
     "documents": ("📑", "Documents & Legal-Lite", "9a3412"),
     "localization": ("🌍", "Localization", "0ea5e9"),
+    "devops-and-cloud": ("☁️", "DevOps & Cloud", "0369a1"),
+    "security-and-privacy": ("🔐", "Security & Privacy", "b91c1c"),
+    "ai-and-prompting": ("🤖", "AI & Prompting", "4f46e5"),
+    "design-and-ux": ("🖌️", "Design & UX", "db2777"),
+    "product-and-project": ("🧭", "Product & Project", "0f766e"),
+    "support-and-sales": ("🤝", "Support & Sales", "ea580c"),
+}
+
+CATEGORY_BLURBS = {
+    "coding": "Explain errors, review code, write tests, refactor, document, work with Git",
+    "writing": "Summaries, emails, rewriting, proofreading, headlines, blogs, speeches, style guides",
+    "learning": "Study plans, simple explanations, quizzes, spaced repetition, exam prep, roadmaps",
+    "productivity": "Meeting notes, task planning, decisions, weekly reviews, OKRs, time audits",
+    "video-and-media": "Video scripts, AI prompts, titles, storyboards, shot lists, podcast notes",
+    "business": "Product descriptions, research briefs, customer replies, SWOT, pricing, go-to-market",
+    "data-and-analytics": "SQL walkthroughs, formulas, cleaning, charts, KPIs, A/B tests, pipelines",
+    "career": "Resume bullets, cover letters, interviews, outreach, negotiation, career changes",
+    "marketing-and-seo": "Meta tags, landing pages, social calendars, A/B tests, content briefs, email sequences",
+    "teaching": "Lesson plans, rubrics, feedback, syllabi, differentiation, curriculum maps",
+    "developer-extras": "API docs, changelogs, bug repros, log analysis, upgrades, release notes",
+    "creative-and-story": "Story premises, character voices, worldbuilding, plot structure, novel outlines",
+    "money-and-admin": "Budgets, invoices, quotes, savings goals, debt plans, cash-flow forecasts",
+    "health-and-lifestyle": "Meal prep, workouts, habits, sleep, stretching, event and trip planning",
+    "documents": "Plain-language terms, red-flag scans, policies, SOPs, letters, handbooks",
+    "localization": "Translation passes, glossaries, README localization",
+    "devops-and-cloud": "Cron, Dockerfiles, CI workflows, runbooks, postmortems, Terraform and Kubernetes reviews",
+    "security-and-privacy": "Password hygiene, phishing checks, secure code, secrets, threat models, access reviews",
+    "ai-and-prompting": "Better prompts, system prompts, few-shot examples, prompt tests, agent and RAG design",
+    "design-and-ux": "Palettes, fonts, UX copy, accessibility checks, wireframes, design systems, audits",
+    "product-and-project": "User stories, PRDs, retros, risk registers, roadmaps, status updates, release checks",
+    "support-and-sales": "Support macros, ticket triage, sales sequences, objections, churn, help centers, proposals",
 }
 LEVEL_COLORS = {"Beginner": "brightgreen", "Intermediate": "orange", "Advanced": "red"}
 LEVEL_DOTS = {"Beginner": "🟢", "Intermediate": "🟠", "Advanced": "🔴"}
@@ -57,7 +88,13 @@ def front_matter(text):
     for line in m.group(1).splitlines():
         if ":" in line:
             k, v = line.split(":", 1)
-            data[k.strip()] = v.strip()
+            v = v.strip()
+            if v.startswith('"') and v.endswith('"'):
+                try:
+                    v = json.loads(v)
+                except ValueError:
+                    pass
+            data[k.strip()] = v
     return data
 
 
@@ -97,6 +134,14 @@ def category_table(items):
     rows = ["| Skill | What it does | Level | Get it |", "|-------|--------------|:-----:|:------:|"]
     for s in items:
         rows.append(f"| {s['emoji']} **[{s['title']}]({s['slug']}/README.md)** | {s['tagline']} | {s['level']} | [📥 SKILL.md]({s['raw']}) |")
+    return "\n".join(rows)
+
+
+def categories_table(items):
+    rows = ["| | Category | Skills | What's inside |", "|:-:|----------|:-----:|---------------|"]
+    for key, (emoji, name, _c) in CATEGORIES.items():
+        n = sum(1 for s in items if s["category"] == key)
+        rows.append(f"| {emoji} | [{name}](skills/{key}/README.md) | {n} | {CATEGORY_BLURBS.get(key, '')} |")
     return "\n".join(rows)
 
 
@@ -156,6 +201,7 @@ def main():
 
     root = ROOT / "README.md"
     text = replace_block(root.read_text(encoding="utf-8"), "SKILLS", root_table(items), root)
+    text = replace_block(text, "CATEGORIES", categories_table(items), root)
     text = re.sub(r"Skill%20library-\d+-", f"Skill%20library-{len(items)}-", text)
     outputs[root] = text
 

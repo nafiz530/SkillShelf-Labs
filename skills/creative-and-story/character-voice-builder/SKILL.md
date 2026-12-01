@@ -1,6 +1,6 @@
 ---
 name: character-voice-builder
-description: Builds a voice sheet for a character: vocabulary level, sentence rhythm, favorite words, verbal tells under stress, and lines the character would never say. Use when the user's characters all sound alike.
+description: "Builds a voice sheet for a character: vocabulary level, sentence rhythm, favorite words, verbal tells under stress, and lines the character would never say. Use when the user's characters all sound alike."
 ---
 
 # Character Voice Builder

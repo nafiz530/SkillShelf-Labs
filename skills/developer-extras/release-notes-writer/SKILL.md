@@ -1,6 +1,6 @@
 ---
 name: release-notes-writer
-description: Turns a changelog entry or merged-PR list into user-facing release notes: what is new, why it matters, and how to try it — without internal jargon. Use when the user ships a release and needs the announcement.
+description: "Turns a changelog entry or merged-PR list into user-facing release notes: what is new, why it matters, and how to try it — without internal jargon. Use when the user ships a release and needs the announcement."
 ---
 
 # Release Notes Writer

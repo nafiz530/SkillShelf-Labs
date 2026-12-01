@@ -1,6 +1,6 @@
 ---
 name: glossary-builder
-description: Extracts a bilingual glossary from source and translated texts: term pairs, usage rules, forbidden variants, and domain notes. Use when the user translates repeatedly and needs consistent terms.
+description: "Extracts a bilingual glossary from source and translated texts: term pairs, usage rules, forbidden variants, and domain notes. Use when the user translates repeatedly and needs consistent terms."
 ---
 
 # Glossary Builder

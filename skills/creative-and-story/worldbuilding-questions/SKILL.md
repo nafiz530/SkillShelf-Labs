@@ -1,6 +1,6 @@
 ---
 name: worldbuilding-questions
-description: Asks the structured questions that make a fictional setting coherent: economy, food, power, weather, belief, and the seams where they rub. Use when the user is building a world and wants it consistent.
+description: "Asks the structured questions that make a fictional setting coherent: economy, food, power, weather, belief, and the seams where they rub. Use when the user is building a world and wants it consistent."
 ---
 
 # Worldbuilding Questions

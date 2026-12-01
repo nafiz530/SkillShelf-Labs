@@ -1,6 +1,6 @@
 ---
 name: linkedin-about-writer
-description: Writes a first-person LinkedIn About section from the user's background: a hook, what they do, proof, and a reason to connect. Use when the user wants their LinkedIn profile rewritten.
+description: "Writes a first-person LinkedIn About section from the user's background: a hook, what they do, proof, and a reason to connect. Use when the user wants their LinkedIn profile rewritten."
 ---
 
 # LinkedIn About Writer

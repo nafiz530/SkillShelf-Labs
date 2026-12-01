@@ -1,6 +1,6 @@
 ---
 name: reading-level-adjuster
-description: Rewrites text to a target reading level or grade: shorter sentences, commoner words, same meaning, with a check that nothing was dropped. Use when the user needs text made easier or harder.
+description: "Rewrites text to a target reading level or grade: shorter sentences, commoner words, same meaning, with a check that nothing was dropped. Use when the user needs text made easier or harder."
 ---
 
 # Reading Level Adjuster
