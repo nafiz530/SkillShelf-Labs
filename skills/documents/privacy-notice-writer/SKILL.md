@@ -1,6 +1,6 @@
 ---
 name: privacy-notice-writer
-description: Writes a clear privacy notice from the data an org actually collects: what, why, where it goes, how long, and the rights people have. Informational draft for review, not legal advice. Use when the user needs a privacy notice for a site, club, or shop.
+description: "Writes a clear privacy notice from the data an org actually collects: what, why, where it goes, how long, and the rights people have. Informational draft for review, not legal advice. Use when the user needs a privacy notice for a site, club, or shop."
 ---
 
 # Privacy Notice Writer
