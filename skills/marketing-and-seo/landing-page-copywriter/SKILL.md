@@ -1,6 +1,6 @@
 ---
 name: landing-page-copywriter
-description: Drafts a complete landing page for a product or offer: hero, benefits, proof, objection handling, and one clear CTA. Use when the user describes a product and needs a page that converts.
+description: "Drafts a complete landing page for a product or offer: hero, benefits, proof, objection handling, and one clear CTA. Use when the user describes a product and needs a page that converts."
 ---
 
 # Landing Page Copywriter
