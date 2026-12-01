@@ -93,3 +93,27 @@ chore:
 tests:
   - changed-files:
       - any-glob-to-any-file: "tests/**"
+
+devops-and-cloud:
+  - changed-files:
+      - any-glob-to-any-file: "skills/devops-and-cloud/**"
+
+security-and-privacy:
+  - changed-files:
+      - any-glob-to-any-file: "skills/security-and-privacy/**"
+
+ai-and-prompting:
+  - changed-files:
+      - any-glob-to-any-file: "skills/ai-and-prompting/**"
+
+design-and-ux:
+  - changed-files:
+      - any-glob-to-any-file: "skills/design-and-ux/**"
+
+product-and-project:
+  - changed-files:
+      - any-glob-to-any-file: "skills/product-and-project/**"
+
+support-and-sales:
+  - changed-files:
+      - any-glob-to-any-file: "skills/support-and-sales/**"
