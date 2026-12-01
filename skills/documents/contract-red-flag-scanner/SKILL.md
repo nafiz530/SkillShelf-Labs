@@ -1,6 +1,6 @@
 ---
 name: contract-red-flag-scanner
-description: "Scans a pasted contract for red flags: unusual clauses, missing protections, one-sided terms, and vague obligations — each flagged with why it matters and what a fair version looks like. Informational review aid, not legal advice. Use when the user receives a contract to sign."
+description: Scans a pasted contract for red flags: unusual clauses, missing protections, one-sided terms, and vague obligations — each flagged with why it matters and what a fair version looks like. Informational review aid, not legal advice. Use when the user receives a contract to sign.
 ---
 
 # Contract Red-Flag Scanner

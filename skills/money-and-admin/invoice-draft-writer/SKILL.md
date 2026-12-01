@@ -1,6 +1,6 @@
 ---
 name: invoice-draft-writer
-description: "Drafts a complete invoice from a described job: numbered lines, dates, payment terms, and a polite note. Use when the user did work and needs to bill for it."
+description: Drafts a complete invoice from a described job: numbered lines, dates, payment terms, and a polite note. Use when the user did work and needs to bill for it.
 ---
 
 # Invoice Draft Writer

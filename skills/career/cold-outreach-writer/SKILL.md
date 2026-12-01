@@ -1,6 +1,6 @@
 ---
 name: cold-outreach-writer
-description: "Writes short first-contact messages (email or DM) that earn replies: a specific hook, one small ask, and a clear next step. Use when the user wants to reach someone new for a job, mentorship, or collaboration."
+description: Writes short first-contact messages (email or DM) that earn replies: a specific hook, one small ask, and a clear next step. Use when the user wants to reach someone new for a job, mentorship, or collaboration.
 ---
 
 # Cold Outreach Writer

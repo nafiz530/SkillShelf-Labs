@@ -1,6 +1,6 @@
 ---
 name: api-reference-writer
-description: "Writes API reference documentation for endpoints: what it does, parameters, a request and response example, and error codes with causes. Use when the user shares an endpoint or API description."
+description: Writes API reference documentation for endpoints: what it does, parameters, a request and response example, and error codes with causes. Use when the user shares an endpoint or API description.
 ---
 
 # API Reference Writer

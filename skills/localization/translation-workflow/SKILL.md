@@ -1,6 +1,6 @@
 ---
 name: translation-workflow
-description: "Runs a structured translation pass: translate in segments, back-check meaning, verify terms against the glossary, and list ambiguities for the user. Use when the user needs real content translated with quality control."
+description: Runs a structured translation pass: translate in segments, back-check meaning, verify terms against the glossary, and list ambiguities for the user. Use when the user needs real content translated with quality control.
 ---
 
 # Translation Workflow

@@ -1,6 +1,6 @@
 ---
 name: dependency-upgrade-advisor
-description: "Plans dependency upgrades as a safe sequence: what breaks, what to upgrade first, what to test between steps, and when to stop and pin. Use when the user pastes a dependency list with available updates."
+description: Plans dependency upgrades as a safe sequence: what breaks, what to upgrade first, what to test between steps, and when to stop and pin. Use when the user pastes a dependency list with available updates.
 ---
 
 # Dependency Upgrade Advisor

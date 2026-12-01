@@ -1,6 +1,6 @@
 ---
 name: bug-repro-writer
-description: "Turns a vague bug description into a minimal reproduction: numbered steps, expected vs actual behavior, environment, and the smallest input that triggers it. Use when the user reports a bug they cannot reproduce cleanly."
+description: Turns a vague bug description into a minimal reproduction: numbered steps, expected vs actual behavior, environment, and the smallest input that triggers it. Use when the user reports a bug they cannot reproduce cleanly.
 ---
 
 # Bug Repro Writer

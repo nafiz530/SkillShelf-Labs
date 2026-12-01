@@ -1,6 +1,6 @@
 ---
 name: social-calendar-builder
-description: "Turns a list of content ideas into a month-long posting calendar per platform: dates, formats, hooks, and a cadence that holds. Use when the user has ideas and needs a realistic schedule."
+description: Turns a list of content ideas into a month-long posting calendar per platform: dates, formats, hooks, and a cadence that holds. Use when the user has ideas and needs a realistic schedule.
 ---
 
 # Social Post Calendar Builder

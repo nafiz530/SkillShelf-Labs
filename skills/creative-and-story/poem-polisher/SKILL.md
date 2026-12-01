@@ -1,6 +1,6 @@
 ---
 name: poem-polisher
-description: "Polishes a user's poem: line-level edits for rhythm, fresh imagery over clichés, and sound — while keeping the poet's voice and intent, with reasons for every change. Use when the user pastes a poem for improvement."
+description: Polishes a user's poem: line-level edits for rhythm, fresh imagery over clichés, and sound — while keeping the poet's voice and intent, with reasons for every change. Use when the user pastes a poem for improvement.
 ---
 
 # Poem Polisher

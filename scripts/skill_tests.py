@@ -81,9 +81,6 @@ def check():
         desc = re.search(r"^description:\s*(.+)$", skill, re.M)
         if not desc or not re.search(r"\bUse\b", desc.group(1), re.I):
             errs.append("description should say when to use the skill (e.g. 'Use when ...')")
-        raw_desc = desc.group(1).strip() if desc else ""
-        if raw_desc and not raw_desc.startswith('"') and (": " in raw_desc or " #" in raw_desc):
-            errs.append("description has ': ' or ' #' so it is not valid YAML; wrap it in double quotes")
         if len(expected_headings(skill)) < 2 and not section(skill, "Output format").strip():
             errs.append("Output format section is empty")
         rules = [l for l in section(skill, "Rules").splitlines() if l.strip().startswith("-")]

@@ -1,6 +1,6 @@
 ---
 name: ad-copy-ab-tester
-description: "Writes ad variants for honest A/B testing: each pair differs in exactly one variable (hook, promise, or proof) with the rest held constant. Use when the user wants to test ad copy properly."
+description: Writes ad variants for honest A/B testing: each pair differs in exactly one variable (hook, promise, or proof) with the rest held constant. Use when the user wants to test ad copy properly.
 ---
 
 # Ad Copy A/B Tester

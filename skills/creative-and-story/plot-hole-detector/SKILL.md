@@ -1,6 +1,6 @@
 ---
 name: plot-hole-detector
-description: "Reads a story outline and finds plot holes: logic breaks, unmotivated turns, and coincidence chains — with severity and the cheapest fix for each. Use when the user has an outline to pressure-test."
+description: Reads a story outline and finds plot holes: logic breaks, unmotivated turns, and coincidence chains — with severity and the cheapest fix for each. Use when the user has an outline to pressure-test.
 ---
 
 # Plot Hole Detector

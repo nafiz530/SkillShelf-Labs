@@ -1,6 +1,6 @@
 ---
 name: habit-system-builder
-description: "Designs one habit as a system: a trigger, a two-minute floor version, streak-recovery rules, and a visible tracker. Use when the user starts habits and drops them by week two."
+description: Designs one habit as a system: a trigger, a two-minute floor version, streak-recovery rules, and a visible tracker. Use when the user starts habits and drops them by week two.
 ---
 
 # Habit System Builder

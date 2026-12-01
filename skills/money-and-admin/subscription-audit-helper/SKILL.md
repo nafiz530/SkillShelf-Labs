@@ -1,6 +1,6 @@
 ---
 name: subscription-audit-helper
-description: "Turns a pasted list of subscriptions into an audit: monthly cost total, which to cancel outright, which to downgrade, and which to rotate. Use when the user wants recurring costs trimmed."
+description: Turns a pasted list of subscriptions into an audit: monthly cost total, which to cancel outright, which to downgrade, and which to rotate. Use when the user wants recurring costs trimmed.
 ---
 
 # Subscription Audit Helper

@@ -1,6 +1,6 @@
 ---
 name: price-quote-writer
-description: "Drafts a price quote from a work description: scope, exclusions, revision limits, timeline, price, and validity period. Use when the user needs to price work before doing it."
+description: Drafts a price quote from a work description: scope, exclusions, revision limits, timeline, price, and validity period. Use when the user needs to price work before doing it.
 ---
 
 # Price Quote Writer

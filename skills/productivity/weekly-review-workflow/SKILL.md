@@ -1,6 +1,6 @@
 ---
 name: weekly-review-workflow
-description: "Runs a guided weekly review in four stages: gather what happened, find patterns and causes, extract lessons, and set a focused plan for next week. Use at the end of a week to reflect honestly and start the next week with priorities."
+description: Runs a guided weekly review in four stages: gather what happened, find patterns and causes, extract lessons, and set a focused plan for next week. Use at the end of a week to reflect honestly and start the next week with priorities.
 ---
 
 # Weekly Review Workflow
