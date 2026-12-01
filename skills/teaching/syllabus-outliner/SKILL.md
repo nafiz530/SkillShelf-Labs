@@ -1,6 +1,6 @@
 ---
 name: syllabus-outliner
-description: Turns course goals and constraints into a week-by-week syllabus: topics in dependency order, assessments spread, and a realistic workload. Use when the user designs a course or cohort.
+description: "Turns course goals and constraints into a week-by-week syllabus: topics in dependency order, assessments spread, and a realistic workload. Use when the user designs a course or cohort."
 ---
 
 # Syllabus Outliner
