@@ -1,6 +1,6 @@
 ---
 name: policy-first-draft
-description: Drafts an internal policy from the user's facts: scope, plain-language rules, and what happens when they are broken — marked as a draft for professional review. Use when the user must write a policy for a school, club, or small org.
+description: "Drafts an internal policy from the user's facts: scope, plain-language rules, and what happens when they are broken — marked as a draft for professional review. Use when the user must write a policy for a school, club, or small org."
 ---
 
 # Policy First Draft
