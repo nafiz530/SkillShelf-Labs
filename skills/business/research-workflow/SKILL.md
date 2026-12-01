@@ -1,6 +1,6 @@
 ---
 name: research-workflow
-description: Runs a full research pass on one question: split it into sub-questions, define what good evidence looks like, weigh the sources the user provides in an evidence table, synthesize per sub-question with confidence levels, and deliver a one-page brief. Use for questions where being wrong is expensive.
+description: "Runs a full research pass on one question: split it into sub-questions, define what good evidence looks like, weigh the sources the user provides in an evidence table, synthesize per sub-question with confidence levels, and deliver a one-page brief. Use for questions where being wrong is expensive."
 ---
 
 # Research Workflow
