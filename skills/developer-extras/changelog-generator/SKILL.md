@@ -1,6 +1,6 @@
 ---
 name: changelog-generator
-description: Turns a commit list or merged-PR titles into a user-facing changelog entry in Keep-a-Changelog style: Added, Changed, Fixed, Removed — skipping internal noise. Use when the user prepares a release.
+description: "Turns a commit list or merged-PR titles into a user-facing changelog entry in Keep-a-Changelog style: Added, Changed, Fixed, Removed — skipping internal noise. Use when the user prepares a release."
 ---
 
 # Changelog Generator
