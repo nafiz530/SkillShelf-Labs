@@ -16,8 +16,8 @@ jobs:
   draft:
     runs-on: ubuntu-latest
     steps:
+      # config-name defaults to release-drafter.yml inside .github/, which is
+      # exactly where the config lives, so no config-name is needed here.
       - uses: release-drafter/release-drafter@v6
-        with:
-          config-name: .github/release-drafter.yml
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
