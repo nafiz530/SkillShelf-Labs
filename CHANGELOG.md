@@ -4,6 +4,16 @@ All notable changes to SkillShelf Labs are documented here. The format follows [
 
 ## [Unreleased]
 
+### Added
+
+- GitHub Pages deployment workflow for the gallery site (`docs/`), with gallery data regenerated on every deploy
+- Deep audit script (`scripts/deep_audit.py`) wired into CI: trigger phrasing, standard sections, real examples, and near-duplicate detection across all 600 skills
+- Manual verification pass over ten flagship skills, recorded in `tests/manual-verification.md`
+
+### Fixed
+
+- The release-drafter workflow failed on every run: `config-name` takes a file name relative to `.github/`, not a path, so it looked for `.github/.github/release-drafter.yml`. The input is removed — the default resolves to the right file
+
 ### Planned
 
 - Translations of the main README and guides (currently English only)
