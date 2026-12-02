@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Check SKILL.md front matter and README raw links
         run: python scripts/validate_skills.py
+      - name: Deep audit of skill files
+        run: python scripts/deep_audit.py --check
       - name: Check skill tables are up to date
         run: python scripts/build_index.py --check
       - name: Run skill quality tests
